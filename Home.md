@@ -20,6 +20,7 @@ Cada conexión mantiene su propio espacio de trabajo, con editor SQL, explorador
 - [Tablas y edición segura](Tablas-y-edicion)
 - [Copias, importación y migraciones](Copias-importacion-y-migraciones)
 - [Personalización y sesión](Personalizacion-y-sesion)
+- [Comunidad, ideas y peticiones](Comunidad-y-peticiones)
 - [Seguridad y privacidad](Seguridad-y-privacidad)
 - [Solución de problemas](Solucion-de-problemas)
 - [Preguntas frecuentes](Preguntas-frecuentes)
@@ -27,7 +28,9 @@ Cada conexión mantiene su propio espacio de trabajo, con editor SQL, explorador
 
 ## Soporte
 
-Si encuentras un problema, revisa primero la guía de solución de problemas. Si continúa, abre una [incidencia en GitHub](https://github.com/DavLagoHern/LakeDB/issues/new) indicando:
+Si quieres proponer una mejora, abre una conversación en el [foro de ideas](https://github.com/DavLagoHern/LakeDB/discussions/categories/ideas) para que otras personas puedan comentar y votar.
+
+Si encuentras un problema, revisa primero la guía de solución de problemas. Si continúa, abre un [reporte de error](https://github.com/DavLagoHern/LakeDB/issues/new?template=bug-report.yml) indicando:
 
 - Versión de LakeDB y macOS.
 - Versión de MySQL o MariaDB.

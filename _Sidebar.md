@@ -14,6 +14,7 @@
 
 ### Ayuda
 
+- [Comunidad y peticiones](Comunidad-y-peticiones)
 - [Seguridad y privacidad](Seguridad-y-privacidad)
 - [Solución de problemas](Solucion-de-problemas)
 - [Preguntas frecuentes](Preguntas-frecuentes)
@@ -21,4 +22,4 @@
 
 ---
 
-[Descargar LakeDB](https://github.com/DavLagoHern/LakeDB/releases) · [Reportar un problema](https://github.com/DavLagoHern/LakeDB/issues/new)
+[Descargar LakeDB](https://github.com/DavLagoHern/LakeDB/releases) · [Comunidad](https://github.com/DavLagoHern/LakeDB/discussions) · [Reportar un problema](https://github.com/DavLagoHern/LakeDB/issues/new?template=bug-report.yml)
