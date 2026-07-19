@@ -10,6 +10,7 @@
 - [Editor SQL](Editor-SQL)
 - [Tablas y edición](Tablas-y-edicion)
 - [Copias y migraciones](Copias-importacion-y-migraciones)
+- [Personalización y sesión](Personalizacion-y-sesion)
 
 ### Ayuda
 

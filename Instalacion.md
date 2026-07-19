@@ -1,5 +1,7 @@
 # Instalación
 
+![Inicio limpio de LakeDB](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/inicio.png)
+
 ## Requisitos actuales
 
 - macOS con Apple Silicon.

@@ -1,5 +1,7 @@
 # Conexiones, SSL y SSH
 
+![Configuración de conexiones](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/nueva-conexion.png)
+
 ## Organización
 
 Puedes guardar conexiones ilimitadas, asignarles un color y agruparlas en carpetas. Cada conexión abierta conserva su propio editor, base seleccionada y pestañas.

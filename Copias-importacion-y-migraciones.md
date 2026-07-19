@@ -1,5 +1,7 @@
 # Copias, importación y migraciones
 
+![Herramientas de backup, restore y migraciones](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/herramientas.png)
+
 ## Exportar conexiones
 
 LakeDB puede exportar conexiones en JSON o CSV. Las contraseñas se excluyen por defecto. Si decides exportarlas en texto legible, la aplicación exige una confirmación reforzada.

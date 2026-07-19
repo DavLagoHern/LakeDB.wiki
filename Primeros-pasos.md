@@ -1,5 +1,7 @@
 # Primeros pasos
 
+![Nueva conexión en LakeDB](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/nueva-conexion.png)
+
 ## 1. Crear una conexión
 
 Pulsa **Nueva conexión** y completa como mínimo:
@@ -17,6 +19,8 @@ Usa **Probar** para validar los datos antes de guardar. Con **Conectar** se guar
 Marca cada conexión como Local, Desarrollo, Staging o Producción. El entorno y el color ayudan a distinguir servidores y activan protecciones reforzadas cuando trabajas en producción.
 
 Si solo necesitas consultar datos, activa **Modo solo lectura**.
+
+![Conexiones agrupadas y diferenciadas por entorno](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/conexiones.png)
 
 ## 3. Explorar la base
 
