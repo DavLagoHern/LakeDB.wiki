@@ -6,6 +6,8 @@ Open as many connection workspaces as your workflow needs. Each connection owns 
 
 Tabs preserve unsaved SQL, cursor and scroll position. They return after a normal restart and from the most recent safe session after an unexpected shutdown; query results and credentials are intentionally excluded.
 
+![Multiple database connections with independent tab sets](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/multitab.png)
+
 LakeDB uses Monaco Editor and supports multiple independent SQL tabs per connection.
 
 ## Execution
