@@ -1,37 +1,43 @@
 # Roadmap to 1.0
 
-![LakeDB roadmap from version 0.1.0 to 1.0 and beyond](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/roadmap/lakedb-roadmap-v0.6.0.png)
+![LakeDB product evolution from 0.1 to 0.6 and what remains before 1.0](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/roadmap/lakedb-roadmap-v0.6.0.png)
 
-LakeDB grows through public milestones. The roadmap keeps shipped work, the proposed path to 1.0 and longer-term Pro exploration clearly separated.
+LakeDB grows through clear product milestones. This roadmap records the evolution from 0.1 to today's 0.6 and defines the work needed before a stable 1.0.
 
-## Released journey
+The milestones tell the product story and do not all map one-to-one to archived downloadable binaries. The [latest release](https://github.com/DavLagoHern/LakeDB/releases/latest) is the supported download.
 
-| Version | Theme | Shipped |
+## Product evolution
+
+| Version | Theme | Product milestone |
 | --- | --- | --- |
-| **0.1.0** | Foundation | The first LakeDB product foundation and public release workflow. |
-| **0.1.1** | Identity | Unified branding, application icon and product documentation. |
-| **0.5.0** | Daily workflows | Diagnostics, configuration backup, database utilities and improved connection management. |
-| **0.6.0 — current** | Cross-platform | macOS, Windows and Linux packages; English/Spanish UI; international documentation and community. |
+| **0.1** | Foundation | The first focused local MySQL and MariaDB desktop foundation. |
+| **0.2** | Connections | Multiple connections, folders, environments, SSL/SSH and independent workspaces. |
+| **0.3** | SQL workspace | SQL editing, tabs, object exploration, history, favorites and result navigation. |
+| **0.4** | Safe data | Table editing, read-only mode, production safeguards, filtering, paging and data exchange. |
+| **0.5** | Database tools | Diagnostics, configuration backup, backup/restore, schema comparison and table copy. |
+| **0.6 — current** | Cross-platform | macOS, Windows and Linux packages, English/Spanish UI, international documentation and community. |
 
-Only the latest build is recommended for download, but earlier versions remain here to show how the product evolved.
+## Before 1.0
 
-## Proposed path to 1.0
+### Signed distribution
 
-### 0.7 — Trust
+Trusted installation flows, code signing, macOS notarization, publisher identity and a documented package-verification path.
 
-The target is a more trusted installation and update experience, stronger recovery/troubleshooting and continued connection reliability. Signed/notarized distribution is part of this direction.
+### Smooth updates
 
-### 0.8 — Productivity
+Reliable update discovery and an upgrade flow that preserves connections, settings and workspace state while clearly communicating migrations.
 
-The candidate focus is faster keyboard navigation, reusable SQL/snippet organization, deeper schema comparison and safer migration/import/export workflows.
+### Polish and accessibility
 
-### 0.9 — Release candidate
+Keyboard navigation, focus and screen-reader improvements, onboarding, troubleshooting, performance and visual consistency.
 
-The focus moves to compatibility, upgrade testing, performance, accessibility, stable workspace migrations and a public release-blocker feedback cycle.
+### Stability and compatibility
 
-### 1.0 — Stable foundation
+A documented compatibility matrix, stable local-data migrations and broader release-candidate testing focused on safety and upgrade blockers.
 
-LakeDB Free reaches a dependable baseline for daily MySQL and MariaDB work, with stable local data behavior, mature environment safeguards, complete documentation and a clear compatibility policy.
+## LakeDB 1.0
+
+Version 1.0 is the stable LakeDB Free foundation: dependable, documented and upgrade-safe for daily MySQL and MariaDB work across supported platforms. Existing Free essentials do not move behind a subscription at 1.0.
 
 ## Beyond 1.0
 
@@ -41,6 +47,6 @@ Read [LakeDB Free and Pro](LakeDB-Free-and-Pro) for more detail.
 
 > The roadmap is a direction, not a fixed schedule. Scope can change with product learning and community feedback.
 
-## Shape the roadmap
+## Help define 1.0
 
-Use [Ideas](https://github.com/DavLagoHern/LakeDB/discussions/categories/ideas) to propose workflows and vote. Bugs and data-safety issues can change milestone priority even when another idea has more votes.
+Use [Ideas](https://github.com/DavLagoHern/LakeDB/discussions/categories/ideas) to propose workflows and vote. Bugs and data-safety issues can change priority even when another idea has more votes.
