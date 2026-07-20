@@ -1,0 +1,15 @@
+# Appearance, Language and Sessions
+
+![LakeDB preferences](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/preferences.png)
+
+## Appearance and language
+
+Choose a dark, light or system theme; independent interface, SQL editor and grid font sizes; comfortable or compact density; and application zoom. LakeDB currently includes English and Spanish under **Preferences → Language**. Menus and workspace text update when the preference is saved, and the translation structure is ready for additional languages.
+
+## Session restore
+
+Choose whether LakeDB restores the visual workspace without connecting, reconnects non-production connections, or starts clean. Production connections never reconnect automatically.
+
+LakeDB can preserve tabs, unsaved SQL, cursor and scroll position, selected databases, table filters/sorting/page, and panel layout. Query results and passwords never enter the session snapshot.
+
+You can also configure maximum rows per result, idle disconnection, history retention and whether potentially sensitive queries may be stored.

@@ -1,1 +1,1 @@
-Documentación oficial de [LakeDB](https://github.com/DavLagoHern/LakeDB) · [Releases](https://github.com/DavLagoHern/LakeDB/releases) · [Issues](https://github.com/DavLagoHern/LakeDB/issues)
+Official [LakeDB](https://github.com/DavLagoHern/LakeDB) documentation · [Releases](https://github.com/DavLagoHern/LakeDB/releases) · [Discussions](https://github.com/DavLagoHern/LakeDB/discussions) · [Issues](https://github.com/DavLagoHern/LakeDB/issues)

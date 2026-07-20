@@ -1,25 +1,25 @@
 ### LakeDB
 
-- [Inicio](Home)
-- [Instalación](Instalacion)
-- [Primeros pasos](Primeros-pasos)
+- [Home](Home)
+- [Installation](Installation)
+- [Getting Started](Getting-Started)
 
-### Uso
+### Use LakeDB
 
-- [Conexiones, SSL y SSH](Conexiones)
-- [Editor SQL](Editor-SQL)
-- [Tablas y edición](Tablas-y-edicion)
-- [Copias y migraciones](Copias-importacion-y-migraciones)
-- [Personalización y sesión](Personalizacion-y-sesion)
+- [Connections, SSL and SSH](Connections-SSL-and-SSH)
+- [SQL Editor](SQL-Editor)
+- [Tables and Safe Editing](Tables-and-Safe-Editing)
+- [Backup, Import and Migrations](Backup-Import-and-Migrations)
+- [Appearance, Language and Sessions](Appearance-Language-and-Sessions)
 
-### Ayuda
+### Help
 
-- [Comunidad y peticiones](Comunidad-y-peticiones)
-- [Seguridad y privacidad](Seguridad-y-privacidad)
-- [Solución de problemas](Solucion-de-problemas)
-- [Preguntas frecuentes](Preguntas-frecuentes)
-- [LakeDB Free y Pro](LakeDB-Free-y-Pro)
+- [Community, Ideas and Requests](Community-Ideas-and-Requests)
+- [Security and Privacy](Security-and-Privacy)
+- [Troubleshooting](Troubleshooting)
+- [Frequently Asked Questions](Frequently-Asked-Questions)
+- [LakeDB Free and Pro](LakeDB-Free-and-Pro)
 
 ---
 
-[Descargar LakeDB](https://github.com/DavLagoHern/LakeDB/releases) · [Comunidad](https://github.com/DavLagoHern/LakeDB/discussions) · [Reportar un problema](https://github.com/DavLagoHern/LakeDB/issues/new?template=bug-report.yml)
+[Download](https://github.com/DavLagoHern/LakeDB/releases) · [Community](https://github.com/DavLagoHern/LakeDB/discussions) · [Report a bug](https://github.com/DavLagoHern/LakeDB/issues/new?template=bug-report.yml)
