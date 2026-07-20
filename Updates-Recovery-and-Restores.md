@@ -1,12 +1,12 @@
 # Updates, Recovery and Restores
 
-LakeDB 0.7 introduces a recovery-first upgrade path. The application can notify you about releases, preserve every connection workspace, protect local migrations and create a recovery artifact before a restore changes data.
+LakeDB provides a recovery-first upgrade path. The application can notify you about releases, download verified packages, preserve every connection workspace, protect local migrations and create a recovery artifact before a restore changes data.
 
 ## Check for updates
 
 Automatic checks are enabled under **Preferences → Automatically check for updates**. LakeDB requests public release metadata from the official GitHub repository and displays a banner when a newer compatible release exists. Use **Help → Check for updates…** for a manual check.
 
-Stable versions ignore prereleases. Beta versions can discover newer betas or a later stable version. LakeDB opens only validated official LakeDB release URLs and never downloads or installs an update silently.
+Stable versions ignore prereleases. Beta versions can discover newer betas or a later stable version. LakeDB uses only validated official LakeDB release and asset URLs, and it never downloads or installs an update without an explicit action.
 
 ## Recover the multiconnection workspace
 
@@ -35,6 +35,18 @@ Local SQLite migrations run in version order and in individual transactions. Bef
 
 If an update cannot start, preserve the profile directory and the pre-migration snapshot before reinstalling or filing a bug.
 
+## Verified in-app updates
+
+From LakeDB 0.8.2 onwards, an update notification includes **Download update** as well as **View release**. LakeDB downloads the package for the current platform into `Downloads/LakeDB Updates`, shows live progress and verifies it against the SHA-256 file published with the release. Installation controls remain disabled until verification succeeds.
+
+- **Windows:** select **Restart and install** to launch the verified installer and close LakeDB cleanly.
+- **macOS:** select **Open DMG**, then replace LakeDB in Applications. Silent replacement requires the signed/notarized 1.0 distribution.
+- **Linux:** select **Launch AppImage** to make the verified package executable, close LakeDB and start the new AppImage.
+
+Downloads can be cancelled or retried. A checksum mismatch, incomplete transfer, unexpected package name or unofficial download URL is rejected.
+
+LakeDB 0.8.0 and 0.8.1 only open the release page, so moving to 0.8.2 requires one final manual download. Updates after 0.8.2 use the complete flow above.
+
 ## Beta signing notice
 
-`0.7.0-beta.1` is intentionally unsigned. macOS Gatekeeper or Windows SmartScreen may warn on first launch. Download only from the official [Releases](https://github.com/DavLagoHern/LakeDB/releases) page and compare the SHA-256 checksum. Stable release CI is configured to require macOS/Windows signing and Apple notarization before publication.
+The 0.8 beta is intentionally unsigned. macOS Gatekeeper or Windows SmartScreen may warn on first launch. Download only from the official [Releases](https://github.com/DavLagoHern/LakeDB/releases) page and compare the SHA-256 checksum. Stable release CI is configured to require macOS/Windows signing and Apple notarization before publication.

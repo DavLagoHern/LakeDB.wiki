@@ -10,7 +10,7 @@ LakeDB keeps multiple database connections open side by side, each with its own 
 
 ![Multiple connections with independent SQL and table tabs](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/multitab.png)
 
-> **LakeDB 0.8.1 is available.** This beta polishes the Windows header, makes connection folders fully manual and retains the safer table editing and structured large-value editor introduced in 0.8. [Read the connection guide](Connections-SSL-and-SSH) or the [safe editing guide](Tables-and-Safe-Editing).
+> **LakeDB 0.8.2 is available.** This beta adds verified in-app update downloads with progress, cancellation and platform-specific install actions. [Read the update guide](Updates-Recovery-and-Restores).
 
 ## Start here
 
