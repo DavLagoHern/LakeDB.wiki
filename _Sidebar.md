@@ -18,6 +18,7 @@
 - [Security and Privacy](Security-and-Privacy)
 - [Troubleshooting](Troubleshooting)
 - [Frequently Asked Questions](Frequently-Asked-Questions)
+- [Roadmap to 1.0](Roadmap-to-1.0)
 - [LakeDB Free and Pro](LakeDB-Free-and-Pro)
 
 ---

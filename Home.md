@@ -19,6 +19,7 @@ Every connection keeps its own SQL editor, object explorer, tables and workspace
 - [Backup, Import and Migrations](Backup-Import-and-Migrations)
 - [Appearance, Language and Sessions](Appearance-Language-and-Sessions)
 - [Security and Privacy](Security-and-Privacy)
+- [Roadmap to 1.0](Roadmap-to-1.0)
 - [LakeDB Free and Pro](LakeDB-Free-and-Pro)
 
 ## Help and community
