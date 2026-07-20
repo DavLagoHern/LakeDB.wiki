@@ -11,6 +11,7 @@
 - [Tables and Safe Editing](Tables-and-Safe-Editing)
 - [Backup, Import and Migrations](Backup-Import-and-Migrations)
 - [Appearance, Language and Sessions](Appearance-Language-and-Sessions)
+- [Updates, Recovery and Restores](Updates-Recovery-and-Restores)
 
 ### Help
 

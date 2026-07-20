@@ -1,5 +1,11 @@
 # SQL Editor
 
+## Multiple connections, independent tabs
+
+Open as many connection workspaces as your workflow needs. Each connection owns an independent set of SQL and table tabs, its selected database and its active tab. Moving between servers restores that connection's exact context, which makes parallel local, staging and production work much safer and faster.
+
+Tabs preserve unsaved SQL, cursor and scroll position. They return after a normal restart and from the most recent safe session after an unexpected shutdown; query results and credentials are intentionally excluded.
+
 LakeDB uses Monaco Editor and supports multiple independent SQL tabs per connection.
 
 ## Execution

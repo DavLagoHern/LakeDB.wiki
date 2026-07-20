@@ -2,7 +2,11 @@
 
 ## The application is blocked on first launch
 
-Early releases are not code-signed. On macOS, use Finder → right-click LakeDB → **Open**. On Windows, verify the package came from this repository before proceeding through SmartScreen. On Linux, make the AppImage executable.
+The 0.7 beta is intentionally not code-signed. On macOS, use Finder → right-click LakeDB → **Open**. On Windows, verify the package came from this repository before proceeding through SmartScreen. On Linux, make the AppImage executable.
+
+## A restore did not complete
+
+Do not retry repeatedly against important data. LakeDB creates a recovery backup before configuration and SQL restores; copy the path shown by the app, preserve that file and inspect Diagnostics. For SQL restores, verify permissions, free disk space, server version and the selected target schema before retrying in a non-production environment.
 
 ## A connection fails
 

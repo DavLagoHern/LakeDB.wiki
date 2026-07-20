@@ -4,6 +4,12 @@
 
 Every connection keeps its own SQL editor, object explorer, tables and workspace state. Your connections, queries and credentials stay on your computer.
 
+## Multitab, built for many connections
+
+LakeDB keeps multiple database connections open side by side, each with its own SQL and table tabs, active schema, editor content and navigation state. Switching between local, staging and production changes the complete workspace instead of mixing tabs from different servers. That multiconnection workspace is preserved across normal exits and recoverable after an unexpected stop.
+
+> **0.7.0 Beta 1 is available.** This resilience beta adds update notices, guarded restores, crash recovery and data-safe migrations. [Read the beta recovery guide](Updates-Recovery-and-Restores).
+
 ![Connections organized in LakeDB](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/connections.png)
 
 ## Start here
@@ -18,6 +24,7 @@ Every connection keeps its own SQL editor, object explorer, tables and workspace
 - [Tables and Safe Editing](Tables-and-Safe-Editing)
 - [Backup, Import and Migrations](Backup-Import-and-Migrations)
 - [Appearance, Language and Sessions](Appearance-Language-and-Sessions)
+- [Updates, Recovery and Restores](Updates-Recovery-and-Restores)
 - [Security and Privacy](Security-and-Privacy)
 - [Roadmap to 1.0](Roadmap-to-1.0)
 - [LakeDB Free and Pro](LakeDB-Free-and-Pro)

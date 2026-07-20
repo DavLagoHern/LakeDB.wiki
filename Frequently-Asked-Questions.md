@@ -18,7 +18,11 @@ LakeDB targets MySQL and MariaDB. Public packages are produced for macOS Apple S
 
 ## Does LakeDB update automatically?
 
-Not yet. Download updates from GitHub Releases and install them over the existing application. Local data is stored separately.
+LakeDB can notify you when a compatible GitHub release is available, but it does not silently install it. Open the release from the notice, close LakeDB and replace or reinstall the application. Local data is stored separately and migrated in place with a pre-migration snapshot.
+
+## Will I lose open tabs after a crash or update?
+
+LakeDB continuously saves recoverable workspace state for every open connection and restores it after normal or unexpected exits. Query results and passwords are intentionally excluded. Keep an independent backup before major operating-system or application changes.
 
 ## Can I use LakeDB in production?
 

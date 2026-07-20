@@ -12,4 +12,8 @@ Choose whether LakeDB restores the visual workspace without connecting, reconnec
 
 LakeDB can preserve tabs, unsaved SQL, cursor and scroll position, selected databases, table filters/sorting/page, and panel layout. Query results and passwords never enter the session snapshot.
 
+The workspace is saved while you work, when the window is hidden and when it closes normally. If the previous process did not shut down cleanly, LakeDB reports that it recovered the saved workspace on the next launch. SQL tabs are restored without reconnecting to production automatically.
+
+Enable or disable background release checks with **Automatically check for updates**. This setting only requests public release metadata from GitHub; LakeDB does not send connection or query data.
+
 You can also configure maximum rows per result, idle disconnection, history retention and whether potentially sensitive queries may be stored.

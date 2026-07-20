@@ -6,11 +6,11 @@ Download the latest build from the official [Releases](https://github.com/DavLag
 
 ## macOS Apple Silicon
 
-Download the `mac-arm64` DMG or ZIP. Open the DMG, or extract the ZIP and move `LakeDB.app` to Applications. Early unsigned builds may require Finder → right-click LakeDB → **Open**.
+Download the `mac-arm64` DMG or ZIP. Open the DMG, or extract the ZIP and move `LakeDB.app` to Applications. The 0.7 beta is intentionally unsigned and may require Finder → right-click LakeDB → **Open**.
 
 ## Windows x64
 
-Download `win-x64-setup.exe` for a normal installation, or `win-x64-portable.exe` to run LakeDB without installing it. Windows SmartScreen may warn about early unsigned builds; verify that the file came from this repository before continuing.
+Download `win-x64-setup.exe` for a normal installation, or `win-x64-portable.exe` to run LakeDB without installing it. Windows SmartScreen may warn about the unsigned beta; verify that the file came from this repository before continuing.
 
 ## Linux x64
 
@@ -23,4 +23,6 @@ chmod +x LakeDB-*-linux-x64.AppImage
 
 ## Updating
 
-LakeDB does not update automatically yet. Close the application, download the new package and replace or reinstall it. Local data is stored outside the application package, but exporting connections and creating a configuration backup before a major update is still recommended.
+LakeDB checks public GitHub release metadata at startup by default and shows a notice when a newer compatible version exists. You can also use **Help → Check for updates…** or disable automatic checks under Preferences.
+
+LakeDB does not silently replace itself. Open the release from the notice, close LakeDB, then replace or reinstall the application. Local data is stored outside the package, migrations create a safety snapshot and session data is preserved, but keeping an independent configuration backup before a major update is still recommended.
