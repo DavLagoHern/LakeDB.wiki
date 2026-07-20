@@ -12,7 +12,7 @@ The renderer has no direct Node.js, filesystem, SQLite, credential or MySQL sock
 
 Configuration restore accepts only a bounded, versioned LakeDB JSON format. Restored credentials are bound to the original destination identity and are cleared if host, user, TLS or SSH details change. Update links are restricted to official LakeDB GitHub release pages.
 
-Release CI uses pinned GitHub actions. The public 0.7 beta is deliberately unsigned; stable tags are blocked unless macOS signing, Apple notarization and Windows signing secrets are present. Every artifact includes a SHA-256 checksum.
+Release CI uses pinned GitHub actions. The public 0.8 beta is deliberately unsigned; stable 1.0+ tags are blocked unless macOS signing, Apple notarization and Windows signing secrets are present. Every artifact includes a SHA-256 checksum.
 
 ## Dangerous SQL
 

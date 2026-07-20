@@ -10,7 +10,7 @@ LakeDB keeps multiple database connections open side by side, each with its own 
 
 ![Multiple connections with independent SQL and table tabs](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/multitab.png)
 
-> **0.7.0 Beta 1 is available.** This resilience beta adds update notices, guarded restores, crash recovery and data-safe migrations. [Read the beta recovery guide](Updates-Recovery-and-Restores).
+> **LakeDB 0.8 is available.** This beta adds clearer buffered row editing and a large-value editor with Plain text, JSON and HTML validation. [Read the safe editing guide](Tables-and-Safe-Editing).
 
 ## Start here
 

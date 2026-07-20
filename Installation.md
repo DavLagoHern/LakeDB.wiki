@@ -6,7 +6,7 @@ Download the latest build from the official [Releases](https://github.com/DavLag
 
 ## macOS Apple Silicon
 
-Download the `mac-arm64` DMG or ZIP. Open the DMG, or extract the ZIP and move `LakeDB.app` to Applications. The 0.7 beta is intentionally unsigned and may require Finder → right-click LakeDB → **Open**.
+Download the `mac-arm64` DMG or ZIP. Open the DMG, or extract the ZIP and move `LakeDB.app` to Applications. The 0.8 beta is intentionally unsigned and may require Finder → right-click LakeDB → **Open**.
 
 ## Windows x64
 

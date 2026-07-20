@@ -6,6 +6,12 @@ The table viewer provides server-side pagination, multi-column sorting, paramete
 
 Edit, insert, duplicate or mark rows for deletion. Changes stay in a local buffer until you select **Apply**, so you can inspect the summary and generated SQL or discard the whole batch.
 
+Pending rows are deliberately easy to distinguish: edited rows are yellow, new rows are green and rows marked for deletion are red. A duplicated row initially appears directly below its source; after **Apply**, the database may place it elsewhere according to generated keys and the active sort.
+
+## Large and structured values
+
+Double-click a large editable cell to open the full-value editor. Choose **Plain text**, **JSON** or **HTML**, then use **Check** before saving. Valid JSON and HTML show a positive status; malformed structured content stays open with a precise error. HTML is validated as source text and is never rendered or executed by LakeDB.
+
 ## Safe row identity
 
 Editing is enabled only when LakeDB can identify exactly one row through a primary key or a complete `UNIQUE` index without nullable columns. Otherwise the table remains read-only.

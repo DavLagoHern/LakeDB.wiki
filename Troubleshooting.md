@@ -2,7 +2,7 @@
 
 ## The application is blocked on first launch
 
-The 0.7 beta is intentionally not code-signed. On macOS, use Finder → right-click LakeDB → **Open**. On Windows, verify the package came from this repository before proceeding through SmartScreen. On Linux, make the AppImage executable.
+The 0.8 beta is intentionally not code-signed. On macOS, use Finder → right-click LakeDB → **Open**. On Windows, verify the package came from this repository before proceeding through SmartScreen. On Linux, make the AppImage executable.
 
 ## A restore did not complete
 
