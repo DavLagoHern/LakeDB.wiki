@@ -10,7 +10,7 @@ LakeDB keeps multiple database connections open side by side, each with its own 
 
 ![Multiple connections with independent SQL and table tabs](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/multitab.png)
 
-> **LakeDB 0.8.3 is available.** This Windows-focused patch adds a cleaner integrated title bar and makes the native **X** exit LakeDB completely. Verified in-app updates remain available on every platform. [Read the update guide](Updates-Recovery-and-Restores).
+> **LakeDB 0.8.4 is available.** LakeDB now opens on Home while preserving every connection and workspace tab in the background. Use the permanent Home button to return to folders at any time, then select a restored tab to reconnect on demand. [Read the session guide](Appearance-Language-and-Sessions).
 
 ## Start here
 

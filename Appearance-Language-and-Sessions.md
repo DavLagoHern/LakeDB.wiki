@@ -10,6 +10,8 @@ Choose a dark, light or system theme; independent interface, SQL editor and grid
 
 Choose whether LakeDB restores the visual workspace without connecting, reconnects non-production connections, or starts clean. Production connections never reconnect automatically.
 
+LakeDB always opens on **Home**, so folders and recent connections are available first. Restored connection and workspace tabs remain visible in the rail: select a disconnected tab to reconnect it on demand. The Home button at the left of the rail returns to the overview without closing tabs or disconnecting active sessions. Automatic non-production reconnections remain in the background.
+
 LakeDB can preserve tabs, unsaved SQL, cursor and scroll position, selected databases, table filters/sorting/page, and panel layout. Query results and passwords never enter the session snapshot.
 
 The workspace is saved while you work, when the window is hidden and when it closes normally. If the previous process did not shut down cleanly, LakeDB reports that it recovered the saved workspace on the next launch. SQL tabs are restored without reconnecting to production automatically.
