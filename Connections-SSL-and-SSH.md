@@ -4,7 +4,13 @@
 
 ## Organization and credentials
 
-Save unlimited connections, assign colors and group them in folders. Each open connection keeps an independent workspace. Saved passwords are encrypted in LakeDB's main process and are never exposed directly to its web-based renderer. Duplicating a connection does not copy its password.
+Save unlimited connections, assign colors and organise them in folders. Each open connection keeps an independent workspace. Saved passwords are encrypted in LakeDB's main process and are never exposed directly to its web-based renderer. Duplicating a connection does not copy its password.
+
+## Organise connections in folders
+
+LakeDB does not create folders from connection names during normal use. Select **New folder**, enter the name you want and choose the saved connections that belong there. The assignments are saved immediately and remain after restarting LakeDB.
+
+If you have connections but no folders, **Auto-generate groups** is also available. It suggests a group from each connection name, applies the suggestions only when you explicitly confirm the action and persists the result. Once a folder exists, this shortcut disappears so your manual organisation remains in control.
 
 ## TLS/SSL
 
