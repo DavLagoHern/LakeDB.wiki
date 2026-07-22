@@ -18,7 +18,13 @@ LakeDB uses Monaco Editor and supports multiple independent SQL tabs per connect
 
 ## Results
 
-Every result set gets its own tab. Copy cells or rows, generate `INSERT`/`UPDATE` snippets, and export CSV, JSON or Excel-compatible `.xls`. Large results are limited and kept temporarily in memory rather than persisted in the session.
+Every result set gets its own tab. Copy cells or rows and generate `INSERT`/`UPDATE` snippets. Interactive results remain deliberately limited and are kept temporarily in memory rather than persisted in the session.
+
+## Complete query exports
+
+Use **Export** from the SQL toolbar or results panel to export the complete read-only query independently from the limited grid. LakeDB opens a review dialog with the exact current editor selection or document, lets you edit the SQL, choose CSV, JSON or Excel-compatible `.xls`, and select the destination before starting.
+
+Complete exports allow optional `SET` or `USE` statements followed by one read-only `SELECT`. Rows stream directly to disk with bounded memory, live row/size/time progress and cancellation. The separate export limit is configurable in Preferences up to 50 million rows; exceeding it fails visibly instead of silently truncating the file.
 
 ## Files, history and favorites
 
