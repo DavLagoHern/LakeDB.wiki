@@ -10,7 +10,7 @@ LakeDB keeps multiple database connections open side by side, each with its own 
 
 ![Multiple connections with independent SQL and table tabs](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/multitab.png)
 
-> **LakeDB 0.8.4 is available.** LakeDB now opens on Home while preserving every connection and workspace tab in the background. Use the permanent Home button to return to folders at any time, then select a restored tab to reconnect on demand. On macOS, closing the window keeps LakeDB available in the Dock. [Read the session guide](Appearance-Language-and-Sessions).
+> **LakeDB 0.9.1 is available.** The current beta combines Migration Studio and the complete daily database workflow with clearer active-connection colors and a roomier default workspace. [Read the release notes](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.9.1).
 
 ## Start here
 
