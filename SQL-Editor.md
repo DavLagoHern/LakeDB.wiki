@@ -22,7 +22,17 @@ Every result set gets its own tab. Copy cells or rows and generate `INSERT`/`UPD
 
 ## Complete query exports
 
-Use **Export** from the SQL toolbar or results panel to export the complete read-only query independently from the limited grid. LakeDB opens a review dialog with the exact current editor selection or document, lets you edit the SQL, choose CSV, JSON or Excel-compatible `.xls`, and select the destination before starting.
+Use **Export** from the SQL toolbar, results panel or a table view to export the complete read-only query independently from the limited grid. LakeDB opens a review dialog containing the exact current editor selection, document or generated table query. You can edit that SQL, choose the format and destination, and set a per-export ceiling up to 50 million rows before starting.
+
+Available formats and options:
+
+- **CSV:** comma, semicolon, tab, pipe or a custom one-character separator; optional headers and UTF-8 BOM; LF or CRLF endings; custom NULL text; automatic or permanent quoting; and spreadsheet-formula protection.
+- **JSON:** compact or pretty arrays, optional omission of NULL properties, parsing of JSON text values, and binary values represented as metadata, Base64 or hexadecimal.
+- **JSON Lines:** one compact JSON object per physical line, ideal for streaming and data pipelines.
+- **Excel-compatible:** a self-contained `.xls` table for convenient opening in spreadsheet software, limited by the worksheet capacity to 1,048,575 data rows.
+- **SQL:** batched `INSERT`, `INSERT IGNORE` or `REPLACE` statements against an explicit destination table, with optional `SET NAMES utf8mb4` and transaction wrapping.
+
+Any format can be written directly through **GZIP**. LakeDB remembers non-sensitive format preferences, but never remembers the reviewed query, destination path or SQL destination table.
 
 Complete exports allow optional `SET` or `USE` statements followed by one read-only `SELECT`. Rows stream directly to disk with bounded memory, live row/size/time progress and cancellation. The separate export limit is configurable in Preferences up to 50 million rows; exceeding it fails visibly instead of silently truncating the file.
 
