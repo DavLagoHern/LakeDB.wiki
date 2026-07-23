@@ -10,7 +10,11 @@ No. Credentials are encrypted locally and connections originate from your comput
 
 ## Which databases and platforms are supported?
 
-LakeDB targets MySQL and MariaDB. Public packages are produced for macOS Apple Silicon, Windows x64 and Linux x64. Additional architectures require separate builds and validation.
+The supported baseline is MySQL 8.4 LTS and MariaDB 10.11, 11.4 and 11.8 LTS. Public packages target macOS 12+ Apple Silicon, Windows 10 22H2/11 x64, and Ubuntu 22.04/24.04 or Debian 12 x64. See [Compatibility](Compatibility) for best-effort combinations and feature-dependent limits.
+
+## Which LakeDB versions receive fixes?
+
+The latest published build receives bug, compatibility and security fixes. Older lines remain in the version history but are not actively supported. See the [Support Policy](Support-Policy).
 
 ## Does LakeDB update automatically?
 

@@ -6,6 +6,8 @@
 
 Choose a dark, light or system theme; independent interface, SQL editor and grid font sizes; comfortable or compact density; and application zoom. LakeDB currently includes English and Spanish under **Preferences → Language**. Menus and workspace text update when the preference is saved, and the translation structure is ready for additional languages.
 
+LakeDB remembers the normal window size and position. Maximizing does not overwrite those bounds, so restoring the window returns to the last saved normal size instead of an arbitrary default.
+
 ## Session restore
 
 Choose whether LakeDB restores the visual workspace without connecting, reconnects non-production connections, or starts clean. Production connections never reconnect automatically.

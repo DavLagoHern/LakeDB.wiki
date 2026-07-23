@@ -12,6 +12,8 @@ LakeDB uses Monaco Editor and supports multiple independent SQL tabs per connect
 
 Changing SQL tabs keeps the current table visible below. The lower pane changes to query results only when you run SQL or select **Query results** explicitly.
 
+When tabs no longer fit, use the compact previous/next controls or the all-tabs menu instead of a permanent horizontal scrollbar. The `+` button remains attached to the last visible tab, and LakeDB always keeps at least one SQL tab open.
+
 ## Schema-aware completion
 
 - Type `database.` to list matching tables and views; continue typing to filter and press Enter to accept.
@@ -24,7 +26,7 @@ The object explorer complements completion: click a table once to open it below,
 
 ## Formatting
 
-The **Format** button cycles between **Compact** and **Expanded** styles. Use the small settings control at the end of the button to choose and remember the starting style. Formatting preserves strings, comments, quoted identifiers and commas inside function calls.
+The **Format** button cycles between **Compact** and **Expanded** styles. Use the small settings control at the end of the button to choose and remember the starting style. Expanded formatting places stored-procedure parameters, inserted columns and `VALUES` expressions on separate lines. Both styles preserve strings, comments, quoted identifiers and commas inside function calls.
 
 ## Execution
 

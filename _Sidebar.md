@@ -17,6 +17,10 @@
 
 - [Community, Ideas and Requests](Community-Ideas-and-Requests)
 - [Security and Privacy](Security-and-Privacy)
+- [Privacy](Privacy)
+- [Security Policy](Security)
+- [Support Policy](Support-Policy)
+- [Compatibility](Compatibility)
 - [Troubleshooting](Troubleshooting)
 - [Frequently Asked Questions](Frequently-Asked-Questions)
 - [Roadmap to 1.0](Roadmap-to-1.0)

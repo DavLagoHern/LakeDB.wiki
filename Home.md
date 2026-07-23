@@ -12,6 +12,16 @@ LakeDB keeps multiple database connections open side by side, each with its own 
 
 > **LakeDB 0.10.4 is available.** It is the latest build in the 0.10 beta line. [Download it](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.10.4) or review the [version history](Version-History).
 
+## What the 0.10 line includes
+
+- A split SQL workspace with independent query tabs above and result/table tabs below.
+- Schema-aware completion for databases, tables, aliases, columns, primary keys and indexes.
+- Safe table and eligible query-result editing, cell filters and typed value controls.
+- Visual table design for columns, indexes, foreign keys and checks with SQL preview.
+- Streaming CSV, JSON, JSON Lines, Excel-compatible and SQL exports.
+- Review-first DBeaver, SQLyog, JSON, CSV and SQL URL connection imports.
+- Compact overflow navigation for busy multiconnection workspaces.
+
 ## Start here
 
 1. [Install LakeDB](Installation).
@@ -26,6 +36,10 @@ LakeDB keeps multiple database connections open side by side, each with its own 
 - [Appearance, Language and Sessions](Appearance-Language-and-Sessions)
 - [Updates, Recovery and Restores](Updates-Recovery-and-Restores)
 - [Security and Privacy](Security-and-Privacy)
+- [Privacy](Privacy)
+- [Security Policy](Security)
+- [Support Policy](Support-Policy)
+- [Compatibility](Compatibility)
 - [Roadmap to 1.0](Roadmap-to-1.0)
 - [Version History](Version-History)
 

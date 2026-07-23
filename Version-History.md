@@ -2,26 +2,28 @@
 
 The [complete version history](https://github.com/DavLagoHern/LakeDB/blob/main/VERSION-HISTORY.md) records every published build with concise `ADD`, `CHANGE`, `FIX` and `SECURITY` entries. The README explains the current product; the roadmap tracks larger feature milestones.
 
+The Releases page keeps the current build, the previous patch and the previous major beta line available as packaged downloads. Older rows remain as historical tagged builds without retained installers.
+
 ## Published builds
 
-| Version | Main theme |
-| --- | --- |
-| [0.10.4](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.10.4) | Review-first connection imports and Unclassified Home connections |
-| [0.10.3](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.10.3) | Smarter SQL, typed editing, schema design and compact multitab workspaces |
-| [0.9.3](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.9.3) | Configurable multi-format streaming exports |
-| [0.9.2](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.9.2) | Complete-query exports and explicit table filters |
-| [0.9.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.9.1) | Active-workspace clarity and preference validation |
-| [0.9.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.9.0) | Migration Studio and reliable long-running query workflows |
-| [0.8.4](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.8.4) | Home-first launch and restored workspace lifecycle |
-| [0.8.3](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.8.3) | Windows lifecycle and title-bar fixes |
-| [0.8.2](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.8.2) | Verified in-app update downloads |
-| [0.8.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.8.1) | Explicit connection folders and integrated Windows menus |
-| [0.8.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.8.0) | Structured value editing and visible pending changes |
-| [0.7.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.7.1) | Compact, consistent grid selection |
-| [0.7.0-beta.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.7.0-beta.1) | Recovery, guarded restores and accessibility |
-| [0.6.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.6.0) | Cross-platform packages and English/Spanish UI |
-| [0.5.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.5.0) | Database tools, backups and diagnostics |
-| 0.1.1 | LakeDB identity and first public documentation |
-| 0.1.0 | Initial LakeDB foundation |
+| Version                                                                          | Main theme                                                                |
+| -------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| [0.10.4](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.10.4)             | Review-first connection imports and Unclassified Home connections         |
+| [0.10.3](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.10.3)             | Smarter SQL, typed editing, schema design and compact multitab workspaces |
+| [0.9.3](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.9.3)               | Configurable multi-format streaming exports                               |
+| [0.9.2](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.9.2)               | Complete-query exports and explicit table filters                         |
+| [0.9.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.9.1)               | Active-workspace clarity and preference validation                        |
+| [0.9.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.9.0)               | Migration Studio and reliable long-running query workflows                |
+| [0.8.4](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.8.4)               | Home-first launch and restored workspace lifecycle                        |
+| [0.8.3](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.8.3)               | Windows lifecycle and title-bar fixes                                     |
+| [0.8.2](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.8.2)               | Verified in-app update downloads                                          |
+| [0.8.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.8.1)               | Explicit connection folders and integrated Windows menus                  |
+| [0.8.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.8.0)               | Structured value editing and visible pending changes                      |
+| [0.7.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.7.1)               | Compact, consistent grid selection                                        |
+| [0.7.0-beta.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.7.0-beta.1) | Recovery, guarded restores and accessibility                              |
+| [0.6.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.6.0)               | Cross-platform packages and English/Spanish UI                            |
+| [0.5.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.5.0)               | Database tools, backups and diagnostics                                   |
+| 0.1.1                                                                            | LakeDB identity and first public documentation                            |
+| 0.1.0                                                                            | Initial LakeDB foundation                                                 |
 
 The 0.2–0.4 stages were development milestones rather than standalone public tags. Versions 0.10.0–0.10.2 were not published as separate builds, so the history does not invent entries for them.

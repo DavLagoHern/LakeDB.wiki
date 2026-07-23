@@ -1,5 +1,7 @@
 # Security and Privacy
 
+This page summarizes LakeDB's application safeguards. See the dedicated [Privacy](Privacy), [Security](Security), [Support Policy](Support-Policy) and [Compatibility](Compatibility) pages for the public policies used for releases and support.
+
 ## Local by default
 
 LakeDB currently has no telemetry, ads or cloud synchronization. Connections and queries are not sent to a LakeDB service. Large results remain temporarily in memory and are excluded from session snapshots.
@@ -12,7 +14,7 @@ The renderer has no direct Node.js, filesystem, SQLite, credential or MySQL sock
 
 Configuration restore accepts only a bounded, versioned LakeDB JSON format. Restored credentials are bound to the original destination identity and are cleared if host, user, TLS or SSH details change. Update links are restricted to official LakeDB GitHub release pages.
 
-Release CI uses pinned GitHub actions. The public 0.8 beta is deliberately unsigned; stable 1.0+ tags are blocked unless macOS signing, Apple notarization and Windows signing secrets are present. Every artifact includes a SHA-256 checksum.
+The public pre-1.0 beta is deliberately unsigned; stable 1.0+ publication is blocked unless macOS signing, Apple notarization and Windows signing requirements are satisfied. Every package includes a matching SHA-256 checksum.
 
 ## Dangerous SQL
 

@@ -6,6 +6,8 @@ Select a cell and open **Table filters** to prefill the builder with that column
 
 The table header stays deliberately compact. Its first row identifies the active table and switches between Data, Structure, Indexes, Foreign keys and DDL. Data actions, pending changes, search, filtering and refresh share a second row only while the Data section is active.
 
+Query results remain read-only by default. For an editable result, double-click a cell or enable edit mode explicitly; LakeDB then applies the same identity and safety checks used by a normal table view. A `SELECT` with no rows still opens an empty grid with its column headers.
+
 ## Visual table design
 
 Create a table from the Tables folder or open **Modify table** from an existing table's context menu. The designer keeps the visual model and generated SQL together:
@@ -37,7 +39,7 @@ LakeDB also matches common MySQL types with appropriate inline controls:
 
 ## Safe row identity
 
-Editing is enabled only when LakeDB can identify exactly one row through a primary key or a complete `UNIQUE` index without nullable columns. Otherwise the table remains read-only.
+Edits can be applied only when LakeDB can identify exactly one row through a primary key or a complete `UNIQUE` index without nullable columns. If the server rejects a value or the row cannot be changed safely, LakeDB keeps the pending edit and exposes the generated SQL/error for review instead of silently discarding it.
 
 ## Conflict detection and rollback
 

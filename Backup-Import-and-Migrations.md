@@ -10,6 +10,17 @@ Use **File → Restore configuration…** to restore a LakeDB configuration back
 
 Saved credentials are retained only when a restored connection still has the same driver, host, port, user, TLS identity and SSH destination. If any of those fields change, LakeDB clears the old credential instead of attaching it to a different server.
 
+## Import connections with review
+
+Connection imports never write directly to the saved list. DBeaver, SQLyog, LakeDB JSON/CSV and SQL files containing MySQL or JDBC URLs first open a review table where you can:
+
+- select only the connections you want;
+- edit imported names and users;
+- apply one password to selected rows or enter passwords individually; and
+- skip duplicates, update existing connections or import them as copies.
+
+LakeDB tries both supported SQLyog password formats. Passwords it cannot recover safely are flagged and left empty rather than saved as encrypted source text. See [Connections, SSL and SSH](Connections-SSL-and-SSH) for the complete connection workflow.
+
 ## SQL tools
 
 LakeDB can export schema structure and data, restore a SQL file, compare schemas, and copy a table's structure or data between connections. Production restore and copy operations require typing `PRODUCTION`.

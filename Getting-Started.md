@@ -12,11 +12,13 @@ Choose Local, Development, Staging or Production. Environment colors make server
 
 ## 3. Explore the database
 
-LakeDB loads databases first, then tables, views, procedures, functions, triggers and events on demand. Double-click a table to open its data, or use its context menu for structure, indexes, relationships and DDL.
+LakeDB loads databases first, then tables, views, procedures, functions, triggers and events on demand. Click a table once to open its data in the lower workspace. While writing SQL, double-click a table deliberately to insert its quoted name at the current cursor. Use the context menu for structure, indexes, relationships, DDL and visual table design.
 
 ## 4. Run SQL
 
 Create a SQL tab and choose a database. LakeDB runs the selection when text is selected; otherwise it resolves the statement under the cursor. Use **Run all** for a multi-statement script.
+
+Type `database.` to complete tables and views, then use the assigned alias followed by `.` to complete columns. Suggestions identify primary keys and indexed columns, and composite-index templates are available directly after `WHERE`.
 
 ## 5. Reuse your work
 
