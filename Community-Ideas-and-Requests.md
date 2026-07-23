@@ -11,6 +11,6 @@ LakeDB's public community lives in [GitHub Discussions](https://github.com/DavLa
 
 A strong request explains the real problem, the current workaround, the desired experience and how frequently it matters. Search first; if an idea already exists, vote and add your distinct use case instead of opening a duplicate.
 
-Requests are assessed using real-world usefulness, community interest, safety, implementation/maintenance cost, and fit with Free or future Pro capabilities. Votes guide priority but do not promise a date.
+Requests are assessed using real-world usefulness, community interest, safety and implementation/maintenance cost. Votes guide priority but do not promise a date.
 
 Remove credentials, tokens, private keys, customer names, internal hosts, confidential queries and production rows before sharing any material.

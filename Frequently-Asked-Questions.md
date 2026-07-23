@@ -1,16 +1,12 @@
 # Frequently Asked Questions
 
-## Does LakeDB Free limit connections or tabs?
+## Does LakeDB limit connections or tabs?
 
-No. Free is intended to be a genuinely useful database client without artificial limits on connections, tabs or editing.
-
-## Will Pro be a separate application?
-
-No. A future subscription will unlock Pro capabilities inside the same LakeDB installation.
+No. The current LakeDB build has no artificial limits on connections, tabs or editing.
 
 ## Are credentials sent to the cloud?
 
-No in the current Free build. Credentials are encrypted locally and connections originate from your computer.
+No. Credentials are encrypted locally and connections originate from your computer.
 
 ## Which databases and platforms are supported?
 

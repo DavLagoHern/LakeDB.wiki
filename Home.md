@@ -10,7 +10,7 @@ LakeDB keeps multiple database connections open side by side, each with its own 
 
 ![Multiple connections with independent SQL and table tabs](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/multitab.png)
 
-> **LakeDB 0.10.3 is available.** The current beta adds a split SQL/table workspace, schema-aware completion, typed editing, compact table controls and overflow navigation for busy workspaces. [Read the release notes](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.10.3).
+> **LakeDB 0.10.4 is available.** It is the latest build in the 0.10 beta line. [Download it](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.10.4) or review the [version history](Version-History).
 
 ## Start here
 
@@ -27,7 +27,7 @@ LakeDB keeps multiple database connections open side by side, each with its own 
 - [Updates, Recovery and Restores](Updates-Recovery-and-Restores)
 - [Security and Privacy](Security-and-Privacy)
 - [Roadmap to 1.0](Roadmap-to-1.0)
-- [LakeDB Free and Pro](LakeDB-Free-and-Pro)
+- [Version History](Version-History)
 
 ## Help and community
 
@@ -35,5 +35,3 @@ LakeDB keeps multiple database connections open side by side, each with its own 
 - [Troubleshooting](Troubleshooting)
 - [Frequently Asked Questions](Frequently-Asked-Questions)
 - [Report a bug](https://github.com/DavLagoHern/LakeDB/issues/new?template=bug-report.yml)
-
-> This Wiki documents the current public build. Roadmap items marked as Pro are not available yet.

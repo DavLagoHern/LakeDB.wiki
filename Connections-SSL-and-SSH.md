@@ -12,6 +12,8 @@ LakeDB does not create folders from connection names during normal use. Select *
 
 If you have connections but no folders, **Auto-generate groups** is also available. It suggests a group from each connection name, applies the suggestions only when you explicitly confirm the action and persists the result. Once a folder exists, this shortcut disappears so your manual organisation remains in control.
 
+Connections without an assigned folder are always available under the virtual **Unclassified** group on Home. This group is only a view: opening it does not write a folder name or modify the saved connections.
+
 ## TLS/SSL
 
 - **Disabled:** connect without TLS.
@@ -30,4 +32,6 @@ LakeDB can reopen a session after selected network errors. It never automaticall
 
 ## Importing connections
 
-The import assistant supports DBeaver, SQLyog, LakeDB JSON/CSV and SQL files containing MySQL or JDBC URLs. Review detected connections and choose how duplicates should be handled before importing.
+The import assistant supports DBeaver, SQLyog, LakeDB JSON/CSV and SQL files containing MySQL or JDBC URLs. Every format opens a review table before anything is saved. Select the rows you want, edit connection names or users, apply one password to the selection or enter passwords individually, and choose how duplicates should be handled.
+
+For SQLyog INI files, LakeDB tries the supported modern and legacy password formats. If a password cannot be recovered safely, LakeDB marks it as unsupported and leaves it empty instead of storing undecodable ciphertext. Enter a shared or per-connection password in the review table before importing when required.
