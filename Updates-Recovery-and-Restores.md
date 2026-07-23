@@ -49,4 +49,10 @@ LakeDB 0.8.0 and 0.8.1 only open the release page, so moving to 0.8.2 requires o
 
 ## Beta signing notice
 
-The current pre-1.0 beta is intentionally unsigned. macOS Gatekeeper or Windows SmartScreen may warn on first launch. Download only from the official [Releases](https://github.com/DavLagoHern/LakeDB/releases) page and compare the SHA-256 checksum. Stable 1.0+ publication is configured to require macOS/Windows signing and Apple notarization.
+The current pre-1.0 beta does not yet use trusted distribution certificates.
+macOS packages have an ad-hoc integrity signature but are not Developer ID
+signed or notarized, while Windows packages remain unsigned. Gatekeeper or
+SmartScreen may therefore warn on first launch. Download only from the official
+[Releases](https://github.com/DavLagoHern/LakeDB/releases) page and compare the
+SHA-256 checksum. Stable 1.0+ publication is configured to require trusted
+macOS/Windows signing and Apple notarization.

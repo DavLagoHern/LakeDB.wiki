@@ -10,7 +10,7 @@ LakeDB keeps multiple database connections open side by side, each with its own 
 
 ![Multiple connections with independent SQL and table tabs](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/multitab.png)
 
-> **LakeDB 0.10.5 is available.** It is the latest build in the 0.10 beta line. [Download it](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.10.5) or review the [version history](Version-History).
+> **LakeDB 0.10.6 is available.** It is the latest build in the 0.10 beta line. [Download it](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.10.6) or review the [version history](Version-History).
 
 ## What the 0.10 line includes
 

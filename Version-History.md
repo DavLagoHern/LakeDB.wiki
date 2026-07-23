@@ -8,6 +8,7 @@ The Releases page keeps the current build, the previous patch and the previous m
 
 | Version                                                                          | Main theme                                                                |
 | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| [0.10.6](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.10.6)             | Complete connection picker and clearer beta installation                  |
 | [0.10.5](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.10.5)             | Consistent LakeDB preferences menu across desktop platforms               |
 | [0.10.4](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.10.4)             | Review-first connection imports and Unclassified Home connections         |
 | [0.10.3](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.10.3)             | Smarter SQL, typed editing, schema design and compact multitab workspaces |

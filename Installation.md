@@ -8,11 +8,28 @@ Check [Compatibility](Compatibility) for the supported operating systems, archit
 
 ## macOS Apple Silicon
 
-Download the `mac-arm64` DMG or ZIP. Open the DMG, or extract the ZIP and move `LakeDB.app` to Applications. The current pre-1.0 beta is intentionally unsigned and may require Finder → right-click LakeDB → **Open**.
+Download the `mac-arm64` DMG or ZIP. Open the DMG, or extract the ZIP, and move
+`LakeDB.app` to Applications. The beta has an integrity-preserving ad-hoc
+signature, but it is not yet signed with a trusted Apple Developer ID or
+notarized.
+
+On first launch:
+
+1. Try to open LakeDB once and close the security warning.
+2. Open **System Settings → Privacy & Security**.
+3. Scroll to Security and choose **Open Anyway** next to LakeDB.
+4. Authenticate if requested, then confirm **Open**.
+
+macOS saves that approval for this copy of LakeDB. Only approve a package
+downloaded from the official release whose SHA-256 matches.
 
 ## Windows x64
 
-Download `win-x64-setup.exe` for a normal installation, or `win-x64-portable.exe` to run LakeDB without installing it. Windows SmartScreen may warn about the unsigned beta; verify that the file came from this repository before continuing.
+Download `win-x64-setup.exe` for a normal installation, or
+`win-x64-portable.exe` to run LakeDB without installing it. The public beta
+does not yet have a trusted Windows code-signing certificate. If Microsoft
+Defender SmartScreen appears, verify that the file and SHA-256 came from the
+official release, select **More info**, then **Run anyway**.
 
 ## Linux x64
 

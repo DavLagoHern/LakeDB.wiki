@@ -2,7 +2,22 @@
 
 ## The application is blocked on first launch
 
-The current pre-1.0 beta is intentionally not code-signed. On macOS, use Finder → right-click LakeDB → **Open**. On Windows, verify the package came from this repository before proceeding through SmartScreen. On Linux, make the AppImage executable.
+The current pre-1.0 beta is not yet signed with trusted Apple/Windows
+distribution certificates.
+
+- **macOS:** move LakeDB to Applications and try to open it once. Then open
+  **System Settings → Privacy & Security**, scroll to Security, choose
+  **Open Anyway** and confirm **Open**. The ad-hoc signature protects the
+  package structure, but it does not replace Apple Developer ID notarization.
+- **Windows:** verify that the EXE came from the official LakeDB release and
+  that its SHA-256 matches. In Microsoft Defender SmartScreen choose
+  **More info**, then **Run anyway**.
+- **Linux:** make the AppImage executable.
+
+Do not bypass a warning for a package obtained from another source or with a
+different checksum. If macOS explicitly says that LakeDB *will damage your
+computer*, rather than saying Apple cannot check it, stop and report the exact
+message.
 
 ## A restore did not complete
 
