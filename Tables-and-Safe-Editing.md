@@ -2,6 +2,21 @@
 
 The table viewer provides server-side pagination, multi-column sorting, parameterized filters, search, column metadata, indexes, foreign keys and DDL.
 
+Select a cell and open **Table filters** to prefill the builder with that column and value. The cell context menu also provides compact actions to filter by the value, exclude it or continue in the full filter builder. `NULL` values use `IS NULL` and `IS NOT NULL` automatically.
+
+The table header stays deliberately compact. Its first row identifies the active table and switches between Data, Structure, Indexes, Foreign keys and DDL. Data actions, pending changes, search, filtering and refresh share a second row only while the Data section is active.
+
+## Visual table design
+
+Create a table from the Tables folder or open **Modify table** from an existing table's context menu. The designer keeps the visual model and generated SQL together:
+
+- Add, remove and reorder columns in a compact resizable grid.
+- Choose data type, length or enum values, default, nullability, primary key, unsigned, auto increment, on-update expression and comment.
+- Build ordered indexes, foreign keys and check constraints.
+- Review the exact create/alter statements in **SQL preview** before applying them.
+
+Procedures, functions, triggers and events open directly as their stored source definition.
+
 ## Buffered changes
 
 Edit, insert, duplicate or mark rows for deletion. Changes stay in a local buffer until you select **Apply**, so you can inspect the summary and generated SQL or discard the whole batch.
@@ -11,6 +26,14 @@ Pending rows are deliberately easy to distinguish: edited rows are yellow, new r
 ## Large and structured values
 
 Double-click a large editable cell to open the full-value editor. Choose **Plain text**, **JSON** or **HTML**, then use **Check** before saving. Valid JSON and HTML show a positive status; malformed structured content stays open with a precise error. HTML is validated as source text and is never rendered or executed by LakeDB.
+
+LakeDB also matches common MySQL types with appropriate inline controls:
+
+- `DATE`, `DATETIME` and `TIMESTAMP` use native date and date-time pickers.
+- Normal clock values in `TIME` use a time picker; negative or greater-than-24-hour durations remain text to preserve MySQL semantics.
+- Numeric columns use numeric input, boolean-like columns use a true/false selector and `ENUM` uses its declared options.
+- Clearing a nullable typed value writes `NULL`.
+- BLOB, binary and geometry summaries stay read-only because their complete value is not materialized in the renderer.
 
 ## Safe row identity
 

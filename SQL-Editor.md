@@ -8,7 +8,23 @@ Tabs preserve unsaved SQL, cursor and scroll position. They return after a norma
 
 ![Multiple database connections with independent tab sets](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/multitab.png)
 
-LakeDB uses Monaco Editor and supports multiple independent SQL tabs per connection.
+LakeDB uses Monaco Editor and supports multiple independent SQL tabs per connection. Query tabs stay above the editor while query results and open tables share a separate lower tab bar. Drag the divider to resize both areas continuously.
+
+Changing SQL tabs keeps the current table visible below. The lower pane changes to query results only when you run SQL or select **Query results** explicitly.
+
+## Schema-aware completion
+
+- Type `database.` to list matching tables and views; continue typing to filter and press Enter to accept.
+- Accepted tables receive a short unique alias automatically.
+- Type `alias.` to list columns with their data type, nullability, primary-key state and index membership.
+- Immediately after `WHERE`, index suggestions can insert every column in a composite index as a ready-to-edit predicate.
+- Value placeholders are quoted and selected so they can be replaced immediately.
+
+The object explorer complements completion: click a table once to open it below, or double-click deliberately to insert its quoted name at the current SQL cursor.
+
+## Formatting
+
+The **Format** button cycles between **Compact** and **Expanded** styles. Use the small settings control at the end of the button to choose and remember the starting style. Formatting preserves strings, comments, quoted identifiers and commas inside function calls.
 
 ## Execution
 
@@ -18,7 +34,7 @@ LakeDB uses Monaco Editor and supports multiple independent SQL tabs per connect
 
 ## Results
 
-Every result set gets its own tab. Copy cells or rows and generate `INSERT`/`UPDATE` snippets. Interactive results remain deliberately limited and are kept temporarily in memory rather than persisted in the session.
+Every result set gets its own tab. Copy cells or rows and generate `INSERT`/`UPDATE` snippets. A `SELECT` that returns zero rows still shows an empty grid with its column headers. Interactive results remain deliberately limited and are kept temporarily in memory rather than persisted in the session.
 
 ## Complete query exports
 

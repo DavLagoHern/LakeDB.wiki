@@ -10,7 +10,7 @@ LakeDB keeps multiple database connections open side by side, each with its own 
 
 ![Multiple connections with independent SQL and table tabs](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/multitab.png)
 
-> **LakeDB 0.9.3 is available.** The current beta adds configurable CSV, JSON, JSON Lines, Excel-compatible and SQL exports, optional GZIP compression and one consistent large-query workflow from editors and tables. [Read the release notes](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.9.3).
+> **LakeDB 0.10.3 is available.** The current beta adds a split SQL/table workspace, schema-aware completion, typed editing, compact table controls and overflow navigation for busy workspaces. [Read the release notes](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.10.3).
 
 ## Start here
 
