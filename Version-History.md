@@ -8,6 +8,7 @@ The Releases page keeps the current build, the previous patch and the previous m
 
 | Version                                                                          | Main theme                                                                |
 | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| [0.11.0-beta.2](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.11.0-beta.2) | Verified restart-and-update installation on Windows                      |
 | [0.11.0-beta.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.11.0-beta.1) | Operational SQL tools, Quick Open and public-beta feedback               |
 | [0.10.6](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.10.6)             | Complete connection picker and clearer beta installation                  |
 | [0.10.5](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.10.5)             | Consistent LakeDB preferences menu across desktop platforms               |

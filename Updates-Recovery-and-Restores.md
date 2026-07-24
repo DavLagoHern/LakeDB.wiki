@@ -39,7 +39,7 @@ If an update cannot start, preserve the profile directory and the pre-migration 
 
 From LakeDB 0.8.2 onwards, an update notification includes **Download update** as well as **View release**. LakeDB downloads the package for the current platform into `Downloads/LakeDB Updates`, shows live progress and verifies it against the SHA-256 file published with the release. Installation controls remain disabled until verification succeeds.
 
-- **Windows:** select **Restart and install** to launch the verified installer and close LakeDB cleanly.
+- **Windows:** select **Restart and update**. LakeDB stores the verified installer in its private update cache, closes cleanly, installs the update silently and reopens when installation finishes.
 - **macOS:** select **Open DMG**, then replace LakeDB in Applications. Silent replacement requires the signed/notarized 1.0 distribution.
 - **Linux:** select **Launch AppImage** to make the verified package executable, close LakeDB and start the new AppImage.
 
