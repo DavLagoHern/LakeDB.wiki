@@ -10,7 +10,7 @@ LakeDB keeps multiple database connections open side by side, each with its own 
 
 ![Multiple connections with independent SQL and table tabs](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/multitab.png)
 
-> **LakeDB 0.11.0 Beta 2 is available.** It adds verified restart-and-update installation on Windows to the operational public beta. [Download the latest build](https://github.com/DavLagoHern/LakeDB/releases/latest) or review the [version history](Version-History).
+> **LakeDB 0.11.1 Beta 2 is available.** It restores clear access to Preferences from the Windows title bar, File menu, keyboard and Quick Open. [Download the latest build](https://github.com/DavLagoHern/LakeDB/releases/latest) or review the [version history](Version-History).
 
 ## What the 0.11 line includes
 

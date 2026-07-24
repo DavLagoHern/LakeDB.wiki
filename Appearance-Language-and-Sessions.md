@@ -6,6 +6,11 @@
 
 Choose a dark, light or system theme; independent interface, SQL editor and grid font sizes; comfortable or compact density; and application zoom. LakeDB currently includes English and Spanish under **Preferences → Language**. Menus and workspace text update when the preference is saved, and the translation structure is ready for additional languages.
 
+Open Preferences from the **LakeDB** application menu on every platform. On
+Windows and Linux it is also available from **File → Preferences…**. Use
+`Cmd+,` on macOS or `Ctrl+,` on Windows and Linux, or search for
+**Preferences** in Quick Open with `Cmd/Ctrl+P`.
+
 LakeDB remembers the normal window size and position. Maximizing does not overwrite those bounds, so restoring the window returns to the last saved normal size instead of an arbitrary default.
 
 ## Session restore
