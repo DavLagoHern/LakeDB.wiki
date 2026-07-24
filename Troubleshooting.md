@@ -39,4 +39,7 @@ LakeDB limits rows and retained bytes to keep the desktop app responsive. Adjust
 
 LakeDB tries the supported modern and legacy SQLyog formats, but other clients may use credential storage that cannot be decrypted safely. Review the warning, then enter a password manually or apply shared credentials to the selected rows in the import preview.
 
-Open **View → Diagnostics** for startup, IPC, connection and SSH events. Reproduce the issue once, copy only relevant entries, remove sensitive details, then use the [bug report form](https://github.com/DavLagoHern/LakeDB/issues/new?template=bug-report.yml).
+Open **View → Diagnostics** for startup, IPC, connection and SSH events.
+Reproduce the issue once, choose **Copy support report**, remove sensitive
+details, then use **Help → Report a problem** or the
+[bug report form](https://github.com/DavLagoHern/LakeDB/issues/new?template=bug-report.yml).

@@ -29,6 +29,10 @@ SQL files are size-checked before being loaded. Before a restore, LakeDB writes 
 
 Before local settings migrations, LakeDB creates a versioned SQLite snapshot next to its local database. Automated upgrade tests cover the original schema through the current schema and verify that connection, preference and session data survive.
 
-Schema comparison currently reports missing, extra or different tables using structure and row counts; it is not yet a full row-by-row synchronization tool.
+Schema comparison reports missing, extra or different tables and can expand
+each changed table to show column, index and foreign-key drift. Column types,
+nullability, defaults, auto-increment and collation are compared alongside
+table engine, charset, collation and row counts. It is not yet a full
+row-by-row data synchronization tool.
 
 Before a significant migration, create and test an independent backup, rehearse in a non-production environment, verify permissions/charset/collation/server versions, and validate the final data before enabling traffic.

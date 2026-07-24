@@ -16,7 +16,9 @@ LakeDB does not send connection settings, credentials, SQL or result data to a L
 
 ## Diagnostics and deletion
 
-Diagnostics remain local until you copy or share them. Review hostnames, database names, paths, SQL fragments and server errors before posting anything publicly.
+Diagnostics and support reports remain local until you copy or share them;
+LakeDB never submits them automatically. Review hostnames, database names,
+paths, SQL fragments and server errors before posting anything publicly.
 
 Uninstalling the application package can leave the local profile in place to protect data during updates or reinstalls. Remove the profile directory separately only after keeping any backup you require.
 

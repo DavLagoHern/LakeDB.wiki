@@ -1,8 +1,8 @@
 # Roadmap to 1.0
 
-![LakeDB 0.10 beta capabilities, upcoming 1.0 trust milestone and future ideas](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/roadmap/lakedb-roadmap-v0.10.png)
+![LakeDB 0.11 beta capabilities, upcoming 1.0 trust milestone and future ideas](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/roadmap/lakedb-roadmap-v0.11.png)
 
-LakeDB grows through clear product milestones. This roadmap records the evolution from 0.1 to today's 0.10 beta line and defines the remaining trust work before a stable 1.0.
+LakeDB grows through clear product milestones. This roadmap records the evolution from 0.1 to today's 0.11 public beta and defines the remaining trust work before a stable 1.0.
 
 The milestones tell the product story and do not all map one-to-one to archived downloadable binaries. The [latest release](https://github.com/DavLagoHern/LakeDB/releases/latest) is the supported download.
 
@@ -19,7 +19,8 @@ The milestones tell the product story and do not all map one-to-one to archived 
 | **0.7 beta**            | Resilience                                     | Update notices, safe restores, tab/crash recovery, migration snapshots, credential binding and accessibility checks.                                                              |
 | **0.8 beta**            | Safe editing polish                            | Visible pending-row states, positional duplication, structured large-value editing and validation feedback.                                                                       |
 | **0.9 beta**            | Migration, workspace clarity and large exports | Migration Studio, safer backup/restore, clearer active-connection workspaces and configurable streaming exports up to 50 million rows.                                            |
-| **0.10 beta — current** | Smarter daily workflow                         | Split query/table panes, schema-aware completion, alias and index guidance, flexible formatting, typed cell editors, review-first connection imports and clearer Home navigation. |
+| **0.10 beta**           | Smarter daily workflow                         | Split query/table panes, schema-aware completion, alias and index guidance, flexible formatting, typed cell editors, review-first connection imports and clearer Home navigation. |
+| **0.11 beta — current** | Operational public beta                        | Explain plans, visual transactions, Quick Open, persistent snippets, SQL-first object editing, granular schema comparison, session monitoring and in-app feedback.                 |
 
 ## Before 1.0
 

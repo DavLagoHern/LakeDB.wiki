@@ -18,6 +18,11 @@ The Releases page retains up to two packaged builds from the current version lin
 - Report reproducible defects with the [bug form](https://github.com/DavLagoHern/LakeDB/issues/new?template=bug-report.yml).
 - Report vulnerabilities through the private process described in [Security](Security).
 
+Use **Help → Report a problem** inside LakeDB to open the bug form. If the
+local diagnostics are useful, open **View → Diagnostics**, copy the support
+report and review it before pasting. LakeDB never submits that report
+automatically.
+
 Include the LakeDB version, operating system, database product/version, expected result and observed result. Remove credentials, customer information, internal hosts and sensitive SQL before posting.
 
 See the canonical [SUPPORT.md](https://github.com/DavLagoHern/LakeDB/blob/main/SUPPORT.md).

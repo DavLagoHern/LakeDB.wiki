@@ -33,6 +33,13 @@ The **Format** button cycles between **Compact** and **Expanded** styles. Use th
 - Run selected text, the statement under the cursor, or the entire script.
 - Cancel an active server query with `KILL QUERY`.
 - Multi-statement scripts are split and run sequentially without enabling the driver's unsafe `multipleStatements` option.
+- Use **Explain** for the current statement or selection. LakeDB highlights full scans, filesorts, temporary-table steps, estimated rows and indexed steps.
+- Use **Explain → Analyze with real execution** only for a single read-only `SELECT`. LakeDB validates this in both the interface and Main process because the server executes the query during analysis.
+- Switch autocommit per SQL tab and commit or roll back the tab-owned session from the compact transaction controls.
+
+Successful execution opens **Results** automatically. A failed execution opens
+**Errors**, even when the lower panel was previously showing DDL, History or
+Messages.
 
 ## Results
 
@@ -54,6 +61,11 @@ Any format can be written directly through **GZIP**. LakeDB remembers non-sensit
 
 Complete exports allow optional `SET` or `USE` statements followed by one read-only `SELECT`. Rows stream directly to disk with bounded memory, live row/size/time progress and cancellation. The separate export limit is configurable in Preferences up to 50 million rows; exceeding it fails visibly instead of silently truncating the file.
 
-## Files, history and favorites
+## Quick Open, snippets, files and history
+
+Press `Cmd/Ctrl+P` to search open connections, tabs, loaded database objects,
+favorites, saved snippets and operational commands without leaving the editor.
+Persistent snippets are managed separately from favorites and can be inserted
+at the current cursor.
 
 Open, save and save-as `.sql` files. LakeDB restores unsaved documents, cursor position and scroll state. Production connections are restored disconnected. History stores result, duration and row count according to your retention preferences; potentially sensitive statements can be excluded. Favorites support names, descriptions, connections, databases and tags.
