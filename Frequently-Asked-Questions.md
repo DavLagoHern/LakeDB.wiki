@@ -18,7 +18,7 @@ The latest published build receives bug, compatibility and security fixes. Older
 
 ## Does LakeDB update automatically?
 
-LakeDB can notify you when a compatible GitHub release is available, but it never installs one without your confirmation. Windows can download, verify, install and reopen LakeDB through **Restart and update**. macOS opens the verified DMG and Linux launches the verified AppImage. Local data is stored separately and migrated in place with a pre-migration snapshot.
+LakeDB can notify you when a compatible GitHub release is available, but it never installs one without your confirmation. Windows downloads and verifies the setup package, then opens the normal visible installer without closing LakeDB. macOS opens the verified DMG and Linux launches the verified AppImage. Local data is stored separately and migrated in place with a pre-migration snapshot.
 
 ## Will I lose open tabs after a crash or update?
 

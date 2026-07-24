@@ -44,6 +44,6 @@ chmod +x LakeDB-*-linux-x86_64.AppImage
 
 LakeDB checks public GitHub release metadata at startup by default and shows a notice when a newer compatible version exists. You can also use **Help → Check for updates…** or disable automatic checks under Preferences.
 
-LakeDB never installs an update without an explicit action. From the update notice you can open the release or download the package for the current platform with progress and SHA-256 verification. On Windows, **Restart and update** closes LakeDB, installs the verified NSIS package silently and reopens the app. macOS opens the verified DMG and Linux launches the verified AppImage. See [Updates, Recovery and Restores](Updates-Recovery-and-Restores) for the complete flow.
+LakeDB never installs an update without an explicit action. From the update notice you can open the release or download the package for the current platform with progress and SHA-256 verification. On Windows, **Open installer** launches the normal verified NSIS setup and leaves LakeDB running; complete setup and then restart the app. macOS opens the verified DMG and Linux launches the verified AppImage. Windows users upgrading from 0.11.0 or 0.11.1 should use **View release** and run the 0.11.2 installer manually once. See [Updates, Recovery and Restores](Updates-Recovery-and-Restores) for the complete flow.
 
 Local data is stored outside the package, migrations create a safety snapshot and session data is preserved, but keeping an independent configuration backup before a major update is still recommended.
