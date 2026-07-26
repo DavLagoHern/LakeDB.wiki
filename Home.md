@@ -1,36 +1,57 @@
 <p align="center"><img src="https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/lakedb-logo.png" width="480" alt="LakeDB"></p>
 
-<p align="center"><strong>A fast, focused desktop client for MySQL and MariaDB.</strong></p>
+<p align="center"><strong>A complete MySQL and MariaDB desktop client with reviewable AI.</strong></p>
 
-Every connection keeps its own SQL editor, object explorer, tables and workspace state. Your connections, queries and credentials stay on your computer.
+## Meet QuerIA in Beta 3.0
 
-## Multitab, built for many connections
+QuerIA brings natural language into the normal LakeDB query workflow. Write
+several requests in a line-based document, prepare only the active line, review
+the exact SQL and decide whether to copy or run it locally.
 
-LakeDB keeps multiple database connections open side by side, each with its own SQL and table tabs, active schema, editor content and navigation state. Switching between local, staging and production changes the complete workspace instead of mixing tabs from different servers. That multiconnection workspace is preserved across normal exits and recoverable after an unexpected stop.
+![Real LakeDB QuerIA workflow](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/queria.png)
+
+QuerIA can prepare one reviewable statement at a time, including complex
+`SELECT`, `INSERT`, `UPDATE`, `DELETE`, `CREATE`, `ALTER` and other supported
+MySQL/MariaDB statements. It uses the active schema, columns, keys, indexes and
+relationships, but never executes generated SQL automatically.
+
+Read [Using QuerIA](Using-QuerIA) before enabling the beta.
+
+## Private until you opt in
+
+QuerIA starts disabled. LakeDB makes no request to LakeDB Service until you
+review the privacy notice and beta terms and choose **Activate and try
+QuerIA**. Choosing **Do not activate yet** keeps the complete SQL client
+offline from that service; activation remains available later in Preferences.
+
+Database credentials, rows and query results are never sent. Questions,
+generated SQL and schema metadata are processed temporarily and are not
+retained. See [Privacy](Privacy) for the exact boundary.
+
+## Still the complete LakeDB workspace
+
+Every connection keeps its own SQL and QuerIA editors, object explorer, table
+tabs, result workspace and active schema. Switching between local, staging and
+production changes the complete workspace instead of mixing context.
 
 ![Multiple connections with independent SQL and table tabs](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/multitab.png)
 
-> **LakeDB 0.11.3 Beta 2 is available.** It streamlines the SQL toolbar, improves Format and Snippets menus, and makes the product workflow easier to explore on mobile. Windows users upgrading from 0.11.0 or 0.11.1 should still use **View release** and run the current installer manually once. [Download the latest build](https://github.com/DavLagoHern/LakeDB/releases/latest) or review the [version history](Version-History).
+Beta 3.0 also includes:
 
-## What the 0.11 line includes
-
-- A split SQL workspace with independent query tabs above and result/table tabs below.
-- Schema-aware completion for databases, tables, aliases, columns, primary keys and indexes.
-- Safe table and eligible query-result editing, cell filters and typed value controls.
-- Visual table design for columns, indexes, foreign keys and checks with SQL preview.
-- Streaming CSV, JSON, JSON Lines, Excel-compatible and SQL exports.
-- Review-first DBeaver, SQLyog, JSON, CSV and SQL URL connection imports.
-- Compact overflow navigation for busy multiconnection workspaces.
-- Explain plans, tab-owned transactions, persistent snippets and `Cmd/Ctrl+P` Quick Open.
-- Editable SQL definitions, granular schema comparison and active-session monitoring.
-- Direct bug/idea links and copyable sanitized support reports.
+- schema-aware SQL completion for databases, tables, aliases, columns, primary
+  keys and indexes;
+- safe table and eligible query-result editing;
+- Explain plans, transactions, persistent snippets and Quick Open;
+- streaming exports, backup, restore, schema comparison and Migration Studio;
+- English and Spanish UI on macOS, Windows and Linux.
 
 ## Start here
 
 1. [Install LakeDB](Installation).
-2. Follow the [Getting Started](Getting-Started) guide.
+2. Follow [Getting Started](Getting-Started).
 3. Configure [connections, SSL and SSH](Connections-SSL-and-SSH).
-4. Learn the [SQL Editor](SQL-Editor).
+4. Learn [Using QuerIA](Using-QuerIA).
+5. Learn the complete [SQL Editor](SQL-Editor).
 
 ## Guides
 
@@ -39,12 +60,7 @@ LakeDB keeps multiple database connections open side by side, each with its own 
 - [Appearance, Language and Sessions](Appearance-Language-and-Sessions)
 - [Updates, Recovery and Restores](Updates-Recovery-and-Restores)
 - [Security and Privacy](Security-and-Privacy)
-- [Privacy](Privacy)
-- [Security Policy](Security)
-- [Support Policy](Support-Policy)
-- [Compatibility](Compatibility)
 - [Roadmap to 1.0](Roadmap-to-1.0)
-- [Version History](Version-History)
 
 ## Help and community
 

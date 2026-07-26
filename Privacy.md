@@ -1,25 +1,62 @@
 # Privacy
 
-LakeDB is local by design. It has no telemetry, advertising, analytics SDK, LakeDB account or LakeDB cloud synchronization.
+LakeDB is local-first. It has no telemetry, advertising, analytics SDK or cloud
+synchronization.
 
 ## Local application data
 
-Connections, encrypted saved credentials, folders, preferences, recoverable workspace sessions, history, favorites and diagnostics live in the operating system's local application-data directory. Query results are temporary and are not restored with the workspace.
-
-Files are opened, saved, imported or exported only through workflows initiated by the user. Configuration backups exclude passwords unless an unencrypted credential export is explicitly requested and confirmed.
+Connections, encrypted saved credentials, folders, preferences, recoverable
+workspace sessions, history, favorites and diagnostics live in the operating
+system's local application-data directory. Query results are temporary and are
+not restored with the workspace.
 
 ## Network activity
 
-LakeDB connects directly to the database and SSH hosts you configure. It also requests public GitHub release metadata when update checks are enabled and downloads update packages from official LakeDB GitHub release assets when requested.
+LakeDB connects directly to database and SSH hosts you configure. It requests
+public GitHub release metadata for update checks and downloads only requested
+official release packages.
 
-LakeDB does not send connection settings, credentials, SQL or result data to a LakeDB service.
+QuerIA is optional and starts disabled. Before activation, LakeDB makes no
+request to LakeDB Service. Choosing **Do not activate yet** keeps it offline;
+activation remains available later in Preferences.
+
+After activation, using QuerIA sends the natural-language question and the
+minimum useful schema metadata over HTTPS for temporary processing.
+
+## QuerIA data boundary
+
+Never sent:
+
+- database credentials;
+- table rows;
+- query results.
+
+Not retained:
+
+- natural-language questions;
+- generated SQL;
+- schema metadata;
+- table names or query results.
+
+Retained:
+
+- anonymous account identifier;
+- optional email or alias;
+- plan and aggregate usage;
+- success or failure;
+- token totals and latency.
+
+Prepared SQL is shown for review and executes from the user's computer only
+after an explicit action.
 
 ## Diagnostics and deletion
 
-Diagnostics and support reports remain local until you copy or share them;
-LakeDB never submits them automatically. Review hostnames, database names,
-paths, SQL fragments and server errors before posting anything publicly.
+Diagnostics remain local until copied or shared. Review hostnames, database
+names, paths, SQL fragments and server errors before posting anything publicly.
 
-Uninstalling the application package can leave the local profile in place to protect data during updates or reinstalls. Remove the profile directory separately only after keeping any backup you require.
+Uninstalling the application may leave the local profile in place to protect
+data during updates. Remove it separately only after keeping any required
+backup.
 
-The canonical public policy is [PRIVACY.md](https://github.com/DavLagoHern/LakeDB/blob/main/PRIVACY.md).
+The canonical policy is
+[PRIVACY.md](https://github.com/DavLagoHern/LakeDB/blob/main/PRIVACY.md).

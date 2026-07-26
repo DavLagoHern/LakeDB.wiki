@@ -4,7 +4,15 @@ This page summarizes LakeDB's application safeguards. See the dedicated [Privacy
 
 ## Local by default
 
-LakeDB currently has no telemetry, ads or cloud synchronization. Connections and queries are not sent to a LakeDB service. Large results remain temporarily in memory and are excluded from session snapshots.
+LakeDB has no telemetry, ads or cloud synchronization. Database connections go
+directly from the computer to the configured host. Large results remain
+temporarily in memory and are excluded from session snapshots.
+
+QuerIA is an optional network feature and starts disabled. LakeDB makes no
+request to LakeDB Service until the user reviews the privacy notice and beta
+terms and explicitly activates it. When used, QuerIA sends only the question
+and minimum useful schema metadata. It never sends database credentials, table
+rows or query results.
 
 ## Credentials and application boundary
 
