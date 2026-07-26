@@ -6,12 +6,10 @@ The Releases page keeps the current build, the previous patch and the previous m
 
 ## Published builds
 
-The next prepared build is **Beta 3.0** (`1.0.0-beta.3.0`), introducing
-QuerIA, explicit privacy opt-in and reviewable natural-language SELECT, DML and
-DDL. It is not listed below until the release is published.
-
 | Version                                                                          | Main theme                                                                |
 | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| [Beta 3.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.3.1)     | Clearer and more reliable downloaded-update installation                  |
+| [Beta 3.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.3.0)     | QuerIA, privacy opt-in and reviewable natural-language SQL                 |
 | [0.11.3-beta.2](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.11.3-beta.2) | Calmer SQL toolbar, improved snippets and complete mobile previews        |
 | [0.11.2-beta.2](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.11.2-beta.2) | Visible, non-disruptive Windows installer flow                            |
 | [0.11.1-beta.2](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.11.1-beta.2) | Reliable Preferences access on Windows and Linux                          |
