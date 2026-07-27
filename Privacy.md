@@ -18,7 +18,7 @@ official release packages.
 
 QuerIA is optional and starts disabled. Before activation, LakeDB makes no
 request to LakeDB Service. Choosing **Do not activate yet** keeps it offline;
-activation remains available later in Preferences.
+activation remains available later in Settings.
 
 After activation, using QuerIA sends the natural-language question and the
 minimum useful schema metadata over HTTPS for temporary processing.
@@ -44,7 +44,7 @@ Retained:
 - optional email or alias;
 - plan and aggregate usage;
 - success or failure;
-- token totals and latency.
+- aggregate operational usage and latency.
 
 Prepared SQL is shown for review and executes from the user's computer only
 after an explicit action.

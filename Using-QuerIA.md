@@ -1,101 +1,93 @@
 # Using QuerIA
 
 QuerIA is LakeDB's optional natural-language query workflow. It prepares SQL
-against the active MySQL or MariaDB schema and always shows the statement
-before execution.
+against MySQL or MariaDB metadata and always shows the statement before
+execution.
 
 ## Activate it
 
-On first launch of Beta 3.0, LakeDB shows the QuerIA privacy notice and beta
-terms before making any LakeDB Service request.
+On first launch, LakeDB shows the QuerIA privacy notice and beta terms before
+making any LakeDB Service request.
 
 - Choose **Activate and try QuerIA** to enable it.
 - Choose **Do not activate yet** to keep it disabled.
-- To activate later, open **Preferences → QuerIA**, choose **Review and
-  activate QuerIA**, review the documents and confirm.
+- To activate later, open **Settings → Account** and review the QuerIA notice.
 
-If you do not activate QuerIA, LakeDB does not contact LakeDB Service.
+## Normal and Agentic generation
+
+Choose the mode in the QuerIA toolbar:
+
+- **Normal** prepares direct requests quickly when the relevant table is clear.
+- **Agentic** can search a broader catalog, inspect relevant structures and
+  indexes, relate tables across databases and review a generated `SELECT` with
+  `EXPLAIN`.
+
+Agentic mode is useful when the user mentions where one value lives but the
+complete answer requires a second table. It is still bounded: LakeDB limits the
+databases, catalog objects and detailed structures the agent can inspect.
 
 ## Prepare a statement
 
-1. Connect to a database and select the active schema.
+1. Connect and select the active database.
 2. Open a **QuerIA** tab.
-3. Write one natural-language request on a line.
-4. Keep the cursor on that line and use the normal Run action or keyboard
-   shortcut.
-5. Review the prepared SQL shown immediately below the request.
-6. Choose **Copy SQL** or **Run query**.
+3. Write one request on a line.
+4. Select **Normal** or **Agentic**.
+5. Choose **Generate with AI**.
+6. Review the SQL, explanation, assumptions, tables and plan signals.
+7. Choose **Copy SQL** or **Run query**.
 
-Running a prepared statement activates the normal Query results tab. QuerIA
-stays open, and a new blank line is ready for another request.
+Running a statement activates the normal Query results tab. QuerIA stays open
+and a new blank line is ready.
 
-## Supported statement families
+Table labels beside a generated result are interactive. Selecting one opens
+that table in the lower workspace without moving away from QuerIA.
 
-Beta 3.0 prepares exactly one reviewable statement:
+## Agentic review
+
+Before it returns a `SELECT`, Agentic mode:
+
+1. discovers candidate objects across accessible databases;
+2. loads the most relevant columns, keys, foreign keys and indexes;
+3. asks the agent to prepare or revise one statement;
+4. verifies that every used table was inspected;
+5. runs `EXPLAIN` against the database named by the SQL;
+6. returns the statement and plan summary for human review.
+
+If a literal value is unknown, QuerIA can leave an editable placeholder instead
+of stopping the workflow with repeated questions.
+
+## Supported statements
 
 - queries and inspection: `SELECT`, `SHOW`, `DESCRIBE`, `EXPLAIN`;
 - data changes: `INSERT`, `UPDATE`, `DELETE`, `REPLACE`;
 - schema changes: `CREATE`, `ALTER`, `DROP`, `TRUNCATE`, `RENAME`.
 
 LakeDB rejects multiple statements, privilege changes, server administration,
-file writes, bulk loading, indirect execution and other unsafe provider output.
-Normal LakeDB read-only and destructive-operation protections still apply.
+file writes, bulk loading, indirect execution and other unsafe output. Normal
+read-only and destructive-operation protections still apply.
 
-## Better requests
+## Review checklist
 
-Include the result, scope and known values:
+- Verify the active connection and every qualified database name.
+- Confirm the selected tables and join columns.
+- Read the index and access-plan summary.
+- Replace every placeholder with the intended value.
+- Check write predicates and keep a verified backup before structural changes.
 
-```text
-Show the 10 users who placed the most bets today,
-including bet count and total stake.
-```
+QuerIA never removes LakeDB's normal confirmations.
 
-```text
-Prepare an insert for a new user with email ada@example.com.
-```
+## Privacy and availability
 
-```text
-Create a user_segments table with an auto-increment primary key,
-a unique name, a description and created/updated timestamps.
-```
-
-Use exact table or column names when you know them. QuerIA can suggest names
-while you type, but it will ask for clarification when a safe statement cannot
-be prepared from the supplied schema and values.
-
-## Review writes and DDL
-
-Prepared SQL can be incomplete or wrong. Before running an `INSERT`, `UPDATE`,
-`DELETE` or schema change:
-
-- verify the active connection and database;
-- read every value and predicate;
-- check that an `UPDATE` or `DELETE` has the intended indexed filter;
-- use a read-only or least-privilege account when possible;
-- keep a verified backup before structural changes.
-
-QuerIA never removes the normal LakeDB confirmations.
-
-## What leaves the device
-
-After activation and only when QuerIA is used, LakeDB sends the question and
-the minimum useful schema metadata to LakeDB Service over HTTPS. Credentials,
-table rows and query results are never sent.
-
+After activation, LakeDB sends the question and minimum useful schema metadata
+for temporary processing. Credentials, rows and query results are never sent.
 Questions, generated SQL, schema metadata and table names are not retained.
-Aggregate usage and operational success/failure data are retained as described
-in [Privacy](Privacy).
 
-## Availability
-
-QuerIA includes a free beta allowance. Additional plans may be introduced
-later. If the optional service is unavailable, QuerIA controls and tabs are
-hidden without deleting their local document state. The complete SQL client
+QuerIA includes a free beta allowance. When the service is unavailable or the
+allowance is exhausted, QuerIA shows a clear state and the complete SQL client
 continues to work.
 
-## Roadmap
+## Request Beta Tester
 
-Beta 3.0 focuses on one reviewed statement. For 1.0, ideas include deeper
-understanding of tables, fields, relationships, indexes, procedures and other
-SQL objects, together with measured quality and stable privacy boundaries. See
-[Roadmap to 1.0](Roadmap-to-1.0).
+Open **Settings → Account**, add an alias and email, briefly describe what you
+want to test and submit the request. No password or email code is required.
+Use **Help → Report an issue** for reproducible problems.

@@ -1,34 +1,31 @@
 # Roadmap to 1.0
 
-![LakeDB Beta 3.0 product and QuerIA roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/roadmap/lakedb-roadmap-beta-3.0.png)
+![LakeDB Beta 4.0 product and QuerIA roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/roadmap/lakedb-roadmap-beta-4.0.png)
 
-Beta 3.0 establishes LakeDB as a complete SQL client with an optional,
-reviewable AI workflow. QuerIA prepares one schema-aware SELECT, DML or DDL
-statement, shows it and waits for explicit local execution.
-
-## Actual → Beta 3.0 → 1.0
+## Foundation → Beta 3 → Beta 4 → 1.0
 
 | Stage | Direction |
 | --- | --- |
-| **Actual** | Complete local SQL foundation: independent workspaces, schema-aware editing, safe data tools, database operations and recovery. |
-| **Beta 3.0 — new** | QuerIA natural-language documents, grounded SELECT, DML and DDL, visible SQL, explicit local execution and privacy opt-in. |
-| **1.0 — direction** | Ideas include deeper understanding of tables, fields, relationships, indexes, procedures and SQL objects, measured quality, stable privacy, signed delivery and product polish. |
+| **SQL foundation** | Independent workspaces, schema-aware editing, safe data tools, database operations and recovery. |
+| **Beta 3** | QuerIA natural-language documents, grounded SQL, visible review, explicit local execution and privacy opt-in. |
+| **Beta 4 — current** | Normal and Agentic generation, cross-database relationships, structure and index inspection, `EXPLAIN` review and Beta Tester feedback. |
+| **1.0 — direction** | Measured quality, trusted signing and distribution, compatibility validation, accessibility and product polish. |
 
-The roadmap is direction, not a fixed schedule. Safety findings, product
-learning and real database workflows can change scope or order.
+The roadmap is direction, not a fixed schedule.
 
 ## Gates before 1.0
 
 ### AI quality
 
-A repeatable evaluation set must cover grounding, syntax, dates, joins,
-indexes, writes, DDL, clarification and rejection of unsafe output.
+A repeatable evaluation set must cover direct and agentic table selection,
+relationships, dates, joins, indexes, placeholders, writes, DDL and unsafe
+output.
 
 ### Privacy and control
 
 No service request before opt-in; no credentials, rows or results sent; no
-retained questions, generated SQL or schema metadata; and a visible review step
-before every execution.
+retained questions, generated SQL or schema names; bounded investigation; and
+visible review before every execution.
 
 ### Signed distribution
 
@@ -38,13 +35,6 @@ clean-machine installation tests, checksums and verified upgrade paths.
 ### Stability and compatibility
 
 A documented MySQL/MariaDB and operating-system matrix, packaged smoke tests on
-all platforms, upgrade tests from retained beta lines and a release-candidate
-soak with no critical data or credential blockers.
-
-### Product polish
-
-Complete accessibility review, performance budgets, onboarding, recovery,
-known-limit and troubleshooting documentation, and a frozen 1.0 candidate
-scope.
+all platforms, retained-beta upgrade tests and a release-candidate soak.
 
 See [Version History](Version-History) for build-level changes.

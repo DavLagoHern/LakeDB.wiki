@@ -2,18 +2,17 @@
 
 <p align="center"><strong>A complete MySQL and MariaDB desktop client with reviewable AI.</strong></p>
 
-## Meet QuerIA in Beta 3.0
+## QuerIA Agent Mode in Beta 4.0
 
-QuerIA brings natural language into the normal LakeDB query workflow. Write
-several requests in a line-based document, prepare only the active line, review
-the exact SQL and decide whether to copy or run it locally.
+QuerIA brings natural language into the normal LakeDB query workflow. Use
+**Normal** generation for a direct SQL draft or **Agentic** generation when the
+answer may require more tables, relationships or index review.
 
-![Real LakeDB QuerIA workflow](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/queria.png)
+![LakeDB Beta 4.0 QuerIA Agent Mode](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/releases/beta4/agent-mode.png)
 
-QuerIA can prepare one reviewable statement at a time, including complex
-`SELECT`, `INSERT`, `UPDATE`, `DELETE`, `CREATE`, `ALTER` and other supported
-MySQL/MariaDB statements. It uses the active schema, columns, keys, indexes and
-relationships, but never executes generated SQL automatically.
+Agentic generation can inspect relevant structures across accessible
+databases, review keys and indexes, relate sources and validate `SELECT` plans
+with `EXPLAIN`. It then returns visible SQL. Nothing runs automatically.
 
 Read [Using QuerIA](Using-QuerIA) before enabling the beta.
 
@@ -21,29 +20,29 @@ Read [Using QuerIA](Using-QuerIA) before enabling the beta.
 
 QuerIA starts disabled. LakeDB makes no request to LakeDB Service until you
 review the privacy notice and beta terms and choose **Activate and try
-QuerIA**. Choosing **Do not activate yet** keeps the complete SQL client
-offline from that service; activation remains available later in Preferences.
+QuerIA**. Activation remains available later in **Settings**.
 
 Database credentials, rows and query results are never sent. Questions,
-generated SQL and schema metadata are processed temporarily and are not
-retained. See [Privacy](Privacy) for the exact boundary.
+generated SQL, schema metadata and table names are processed temporarily and
+are not retained. See [Privacy](Privacy) for the exact boundary.
 
 ## Still the complete LakeDB workspace
 
 Every connection keeps its own SQL and QuerIA editors, object explorer, table
-tabs, result workspace and active schema. Switching between local, staging and
-production changes the complete workspace instead of mixing context.
+tabs, result workspace and active schema. Beta 4 also adds connection search
+on Home and in the connection picker.
 
 ![Multiple connections with independent SQL and table tabs](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/multitab.png)
 
-Beta 3.0 also includes:
+The complete client includes schema-aware SQL completion, safe table editing,
+Explain plans, transactions, Quick Open, streaming exports, backup, restore,
+schema comparison and Migration Studio on macOS, Windows and Linux.
 
-- schema-aware SQL completion for databases, tables, aliases, columns, primary
-  keys and indexes;
-- safe table and eligible query-result editing;
-- Explain plans, transactions, persistent snippets and Quick Open;
-- streaming exports, backup, restore, schema comparison and Migration Studio;
-- English and Spanish UI on macOS, Windows and Linux.
+## Beta Tester
+
+Request Beta Tester access from **Settings → Account**. Add an alias, email and
+a short description of the workflow you want to test. Do not include
+credentials, customer data or confidential SQL.
 
 ## Start here
 
@@ -53,18 +52,9 @@ Beta 3.0 also includes:
 4. Learn [Using QuerIA](Using-QuerIA).
 5. Learn the complete [SQL Editor](SQL-Editor).
 
-## Guides
+## Help
 
-- [Tables and Safe Editing](Tables-and-Safe-Editing)
-- [Backup, Import and Migrations](Backup-Import-and-Migrations)
-- [Appearance, Language and Sessions](Appearance-Language-and-Sessions)
-- [Updates, Recovery and Restores](Updates-Recovery-and-Restores)
-- [Security and Privacy](Security-and-Privacy)
-- [Roadmap to 1.0](Roadmap-to-1.0)
-
-## Help and community
-
-- [Community, Ideas and Requests](Community-Ideas-and-Requests)
 - [Troubleshooting](Troubleshooting)
 - [Frequently Asked Questions](Frequently-Asked-Questions)
+- [Roadmap to 1.0](Roadmap-to-1.0)
 - [Report a bug](https://github.com/DavLagoHern/LakeDB/issues/new?template=bug-report.yml)

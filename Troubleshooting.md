@@ -35,6 +35,20 @@ Editing requires a primary key or a complete non-nullable `UNIQUE` index. It is 
 
 LakeDB limits rows and retained bytes to keep the desktop app responsive. Adjust the result limit in Preferences, or add filters and limits to the query.
 
+## QuerIA selected the wrong table or relationship
+
+Try **Agentic** generation and include the known table or column name in the
+request. Review the tables and plan signals shown beside the result before
+running it. If the relationship is still wrong, use **Help → Report an issue**
+and describe the expected tables and join columns without sharing credentials,
+customer data or confidential SQL.
+
+## QuerIA is unavailable
+
+Open **LakeDB IA** to test the service state. If the allowance is exhausted,
+LakeDB shows when it will become available again. QuerIA documents remain on
+the device and the complete SQL client continues to work.
+
 ## Imported passwords are missing
 
 LakeDB tries the supported modern and legacy SQLyog formats, but other clients may use credential storage that cannot be decrypted safely. Review the warning, then enter a password manually or apply shared credentials to the selected rows in the import preview.

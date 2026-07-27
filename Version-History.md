@@ -8,6 +8,7 @@ The Releases page keeps the current build, the previous patch and the previous m
 
 | Version                                                                          | Main theme                                                                |
 | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| [Beta 4.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.4.0)     | QuerIA Agent Mode, cross-database relationships and index-plan review     |
 | [Beta 3.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.3.1)     | Clearer and more reliable downloaded-update installation                  |
 | [Beta 3.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.3.0)     | QuerIA, privacy opt-in and reviewable natural-language SQL                 |
 | [0.11.3-beta.2](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.11.3-beta.2) | Calmer SQL toolbar, improved snippets and complete mobile previews        |
