@@ -26,7 +26,15 @@ You can provide a PEM certificate authority and control server certificate verif
 
 ## SSH tunnel
 
-Enable **Use integrated SSH tunnel** and enter the SSH host, port, username, optional private-key path and keepalive interval. LakeDB uses the operating system's `ssh` binary and a temporary local port. Keys protected by a passphrase must already be available through `ssh-agent`.
+Choose one of three connection routes:
+
+- **Direct connection** contacts the database host and port without SSH.
+- **Integrated SSH tunnel** opens a temporary local port and supports SSH password authentication, a private key with an optional passphrase, or the operating system's OpenSSH configuration and agent. SSH credentials are encrypted separately from the database password. An optional SHA-256 server fingerprint can pin the expected SSH host key.
+- **External local tunnel** connects LakeDB to a host and forwarded port already managed on the computer, for example a tunnel started with `ssh -N -L 3307:localhost:3306 -p 65002 user@server`.
+
+When using an integrated tunnel, the database host and port are the address as
+seen from the SSH server. On many shared hosting services this is
+`localhost:3306`.
 
 ## Automatic reconnection
 
