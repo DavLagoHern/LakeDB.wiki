@@ -26,15 +26,33 @@ Agentic mode is useful when the user mentions where one value lives but the
 complete answer requires a second table. It is still bounded: LakeDB limits the
 databases, catalog objects and detailed structures the agent can inspect.
 
+## Reusable business context
+
+Open **LakeDB IA → Context** to create named instructions that explain business
+terminology, database roles, table-selection priorities and known
+relationships.
+
+- Each context has a short name and up to 20,000 characters of instructions.
+- One context can be the default for new connections.
+- The QuerIA toolbar can keep that default, select another saved context or
+  explicitly use no context.
+- An override is remembered independently for each connection.
+
+Both Normal and Agentic generation use the selected context when choosing
+catalog objects and preparing SQL. Context can guide interpretation, but it
+cannot override LakeDB's safety rules or authorize schema objects that were not
+inspected.
+
 ## Prepare a statement
 
 1. Connect and select the active database.
 2. Open a **QuerIA** tab.
 3. Write one request on a line.
 4. Select **Normal** or **Agentic**.
-5. Choose **Generate with AI**.
-6. Review the SQL, explanation, assumptions, tables and plan signals.
-7. Choose **Copy SQL** or **Run query**.
+5. Keep the default business context, choose another one or select no context.
+6. Choose **Generate with AI**.
+7. Review the SQL, explanation, assumptions, tables and plan signals.
+8. Choose **Copy SQL** or **Run query**.
 
 Running a statement activates the normal Query results tab. QuerIA stays open
 and a new blank line is ready.
@@ -78,9 +96,10 @@ QuerIA never removes LakeDB's normal confirmations.
 
 ## Privacy and availability
 
-After activation, LakeDB sends the question and minimum useful schema metadata
-for temporary processing. Credentials, rows and query results are never sent.
-Questions, generated SQL, schema metadata and table names are not retained.
+After activation, LakeDB sends the question, the selected business context and
+minimum useful schema metadata for temporary processing. Credentials, rows and
+query results are never sent. Questions, generated SQL, business context,
+schema metadata and table names are not retained.
 
 QuerIA includes a free beta allowance. When the service is unavailable or the
 allowance is exhausted, QuerIA shows a clear state and the complete SQL client

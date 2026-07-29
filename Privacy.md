@@ -20,8 +20,10 @@ QuerIA is optional and starts disabled. Before activation, LakeDB makes no
 request to LakeDB Service. Choosing **Do not activate yet** keeps it offline;
 activation remains available later in Settings.
 
-After activation, using QuerIA sends the natural-language question and the
-minimum useful schema metadata over HTTPS for temporary processing.
+After activation, using QuerIA sends the natural-language question, the
+selected business context (when enabled) and the minimum useful schema metadata
+over HTTPS for temporary processing. Reusable context profiles and their
+connection assignments remain stored locally.
 
 ## QuerIA data boundary
 
@@ -34,6 +36,7 @@ Never sent:
 Not retained:
 
 - natural-language questions;
+- selected business context;
 - generated SQL;
 - schema metadata;
 - table names or query results.

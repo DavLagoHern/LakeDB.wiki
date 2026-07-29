@@ -23,8 +23,9 @@ review the privacy notice and beta terms and choose **Activate and try
 QuerIA**. Activation remains available later in **Settings**.
 
 Database credentials, rows and query results are never sent. Questions,
-generated SQL, schema metadata and table names are processed temporarily and
-are not retained. See [Privacy](Privacy) for the exact boundary.
+selected business context, generated SQL, schema metadata and table names are
+processed temporarily and are not retained. Reusable context profiles remain
+stored locally. See [Privacy](Privacy) for the exact boundary.
 
 ## Still the complete LakeDB workspace
 

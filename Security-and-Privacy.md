@@ -10,9 +10,10 @@ temporarily in memory and are excluded from session snapshots.
 
 QuerIA is an optional network feature and starts disabled. LakeDB makes no
 request to LakeDB Service until the user reviews the privacy notice and beta
-terms and explicitly activates it. When used, QuerIA sends only the question
-and minimum useful schema metadata. It never sends database credentials, table
-rows or query results.
+terms and explicitly activates it. When used, QuerIA sends only the question,
+the selected business context (when enabled) and minimum useful schema
+metadata. Reusable context profiles remain stored locally. QuerIA never sends
+database credentials, table rows or query results.
 
 ## Credentials and application boundary
 

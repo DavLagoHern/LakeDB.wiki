@@ -1,6 +1,6 @@
 # Roadmap to 1.0
 
-![LakeDB Beta 4.0 product and QuerIA roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/roadmap/lakedb-roadmap-beta-4.0.png)
+![LakeDB Beta 4.4 product and QuerIA roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/roadmap/lakedb-roadmap-beta-4.4.png)
 
 ## Foundation → Beta 3 → Beta 4 → 1.0
 
@@ -8,7 +8,7 @@
 | --- | --- |
 | **SQL foundation** | Independent workspaces, schema-aware editing, safe data tools, database operations and recovery. |
 | **Beta 3** | QuerIA natural-language documents, grounded SQL, visible review, explicit local execution and privacy opt-in. |
-| **Beta 4 — current** | Normal and Agentic generation, cross-database relationships, structure and index inspection, `EXPLAIN` review and Beta Tester feedback. |
+| **Beta 4 — current** | Reusable business context, Normal and Agentic generation, cross-database relationships, structure and index inspection, `EXPLAIN` review and Beta Tester feedback. |
 | **1.0 — direction** | Measured quality, trusted signing and distribution, compatibility validation, accessibility and product polish. |
 
 The roadmap is direction, not a fixed schedule.
@@ -24,8 +24,8 @@ output.
 ### Privacy and control
 
 No service request before opt-in; no credentials, rows or results sent; no
-retained questions, generated SQL or schema names; bounded investigation; and
-visible review before every execution.
+retained questions, generated SQL, selected business context or schema names;
+bounded investigation; and visible review before every execution.
 
 ### Signed distribution
 
