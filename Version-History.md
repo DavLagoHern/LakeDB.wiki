@@ -8,6 +8,7 @@ The Releases page keeps the current build, the previous patch and the previous m
 
 | Version                                                                          | Main theme                                                                |
 | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| [Beta 4.4.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.4.4.1) | Reliable stored-procedure completion and clearer `CALL` editing           |
 | [Beta 4.4](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.4.4)     | Reusable business context, clearer execution and server activity          |
 | [Beta 4.3](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.4.3)     | SSH connection routes and unified result/table filtering                  |
 | [Beta 4.2](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.4.2)     | Shared QuerIA accounts and linked-device management                       |
