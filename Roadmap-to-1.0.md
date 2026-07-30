@@ -1,6 +1,6 @@
 # Roadmap to 1.0
 
-![LakeDB Beta 4.4 product and QuerIA roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/roadmap/lakedb-roadmap-beta-4.4.png)
+![LakeDB Beta 4.5 product and safety roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/roadmap/lakedb-roadmap-beta-4.5.png)
 
 ## Foundation → Beta 3 → Beta 4 → 1.0
 
@@ -12,6 +12,10 @@
 | **1.0 — direction** | Measured quality, trusted signing and distribution, compatibility validation, accessibility and product polish. |
 
 The roadmap is direction, not a fixed schedule.
+
+Beta 4.5 extends the current stage with environment-aware confirmation levels,
+safer Production defaults, bulk connection editing and on-demand server
+monitoring.
 
 ## Gates before 1.0
 
