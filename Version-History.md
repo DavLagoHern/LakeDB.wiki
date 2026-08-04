@@ -8,6 +8,8 @@ The Releases page keeps the current build, the previous patch and the previous m
 
 | Version                                                                          | Main theme                                                                |
 | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| [Beta 5.0.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.5.0.1) | Message-panel scrolling and clearer pending Enterprise access             |
+| [Beta 5.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.5.0)     | Local SQL diagnostics, safe quick fixes and faster large-table browsing   |
 | [Beta 4.5](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.4.5.0)   | Environment-aware safeguards and faster connection management             |
 | [Beta 4.4.2](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.4.4.2) | Complete query-result sorting and accurate table pagination               |
 | [Beta 4.4.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.4.4.1) | Reliable stored-procedure completion and clearer `CALL` editing           |
