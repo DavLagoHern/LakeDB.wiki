@@ -1,6 +1,6 @@
 # Compatibility
 
-This is the conservative support baseline for the LakeDB 0.10 line and intended 1.0 foundation.
+This is the conservative support baseline for LakeDB Beta 5.1 and the intended 1.0 foundation.
 
 ## Desktop systems
 
@@ -23,8 +23,16 @@ Node.js, Electron, Docker and database client libraries are bundled or unnecessa
 | MySQL 8.0 and MariaDB 10.6                         | Best effort; upstream community maintenance has ended |
 | Newer innovation, rolling or LTS lines             | Best effort until added to the baseline               |
 | Managed services and MySQL-compatible forks        | Best effort                                           |
-| PostgreSQL, SQLite, SQL Server and Oracle Database | Unsupported as connection targets                     |
+| SQLite 3 local database files                      | Supported in Beta 5.1                                 |
+| PostgreSQL, SQL Server and Oracle Database         | Unsupported as connection targets                     |
 
 Feature availability still depends on server permissions, SQL modes, character sets, collations and storage engines. Integrated SSH requires the operating system's `ssh` command, and table editing requires a primary key or complete non-nullable unique index.
+
+SQLite supports tables, views, triggers, SQL execution and cancellation,
+explicit transactions, safe row editing, `EXPLAIN QUERY PLAN`, local
+diagnostics and reviewable AI help. Database dump/restore, schema comparison,
+table copy, server monitoring, SSH and TLS are not SQLite capabilities in
+Beta 5.1. LakeDB's live internal SQLite database is protected; inspect a copy
+or backup instead.
 
 See the canonical [compatibility policy](https://github.com/DavLagoHern/LakeDB/blob/main/COMPATIBILITY.md) for connection requirements and feature boundaries.

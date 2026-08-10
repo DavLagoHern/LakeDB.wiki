@@ -1,6 +1,18 @@
 <p align="center"><img src="https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/lakedb-logo.png" width="480" alt="LakeDB"></p>
 
-<p align="center"><strong>A complete MySQL and MariaDB desktop client with reviewable AI.</strong></p>
+<p align="center"><strong>A complete MySQL, MariaDB and SQLite desktop client with reviewable AI.</strong></p>
+
+## SQLite in Beta 5.1
+
+Open local `.db`, `.sqlite` and `.sqlite3` files beside MySQL and MariaDB
+connections. SQLite workspaces support tables, views, triggers, transactional
+SQL, safe row editing, `EXPLAIN QUERY PLAN`, local diagnostics and reviewable
+AI help.
+
+LakeDB shows only capabilities supported by the active engine. SQLite does not
+currently expose server monitoring, SSH/TLS, database dump/restore, schema
+comparison or table copy. Read [SQLite Files](SQLite-Files) for the exact
+boundary and the safe way to inspect a copy of LakeDB's internal schema.
 
 ## QuerIA Agent Mode in Beta 4.0
 

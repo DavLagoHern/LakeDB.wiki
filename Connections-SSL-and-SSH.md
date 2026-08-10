@@ -18,6 +18,9 @@ Connections without an assigned folder are always available under the virtual **
 
 ## TLS/SSL
 
+TLS and SSH apply to MySQL and MariaDB server connections. SQLite connections
+open a local file and do not show network or credential fields.
+
 - **Disabled:** connect without TLS.
 - **Preferred:** use TLS when the server provides it.
 - **Required:** refuse non-TLS connections.

@@ -1,21 +1,22 @@
 # Roadmap to 1.0
 
-![LakeDB Beta 4.5 product and safety roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/roadmap/lakedb-roadmap-beta-4.5.png)
+![LakeDB Beta 5.1 multi-engine roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/roadmap/lakedb-roadmap-beta-5.1.png)
 
-## Foundation → Beta 3 → Beta 4 → 1.0
+## Foundation → Beta 3 → Beta 4 → Beta 5 → 1.0
 
 | Stage | Direction |
 | --- | --- |
 | **SQL foundation** | Independent workspaces, schema-aware editing, safe data tools, database operations and recovery. |
 | **Beta 3** | QuerIA natural-language documents, grounded SQL, visible review, explicit local execution and privacy opt-in. |
-| **Beta 4 — current** | Reusable business context, Normal and Agentic generation, cross-database relationships, structure and index inspection, `EXPLAIN` review and Beta Tester feedback. |
+| **Beta 4 — complete** | Reusable business context, Normal and Agentic generation, cross-database relationships, structure and index inspection, `EXPLAIN` review and Beta Tester feedback. |
+| **Beta 5 — current** | SQLite beside MySQL/MariaDB, explicit engine capabilities, local diagnostics, reviewable AI correction and hardened migrations. |
 | **1.0 — direction** | Measured quality, trusted signing and distribution, compatibility validation, accessibility and product polish. |
 
 The roadmap is direction, not a fixed schedule.
 
-Beta 4.5 extends the current stage with environment-aware confirmation levels,
-safer Production defaults, bulk connection editing and on-demand server
-monitoring.
+Beta 5.1 extends the complete workspace to local SQLite files while preserving
+engine-specific boundaries. Internal upgrades validate their migration ledger
+and schema, create a safety backup and roll back on failure.
 
 ## Gates before 1.0
 
@@ -38,7 +39,7 @@ clean-machine installation tests, checksums and verified upgrade paths.
 
 ### Stability and compatibility
 
-A documented MySQL/MariaDB and operating-system matrix, packaged smoke tests on
+A documented MySQL/MariaDB/SQLite and operating-system matrix, packaged smoke tests on
 all platforms, retained-beta upgrade tests and a release-candidate soak.
 
 See [Version History](Version-History) for build-level changes.
