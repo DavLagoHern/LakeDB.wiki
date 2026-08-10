@@ -1,6 +1,8 @@
 <p align="center"><img src="https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/lakedb-logo.png" width="480" alt="LakeDB"></p>
 
-<p align="center"><strong>A complete MySQL, MariaDB and SQLite desktop client with reviewable AI.</strong></p>
+<p align="center"><strong>A local-first, multi-database desktop client with reviewable AI.</strong></p>
+
+<p align="center">Currently supporting MySQL, MariaDB and SQLite.</p>
 
 ## SQLite in Beta 5.1
 
