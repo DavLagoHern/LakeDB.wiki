@@ -4,6 +4,22 @@
 
 <p align="center">Currently supporting MySQL, MariaDB and SQLite.</p>
 
+## Comparison and object definitions in Beta 5.2
+
+Database Tools now lets you choose exactly what to analyze: tables, views,
+procedures, functions, triggers and events. Table checks can include structure,
+row counts or both. The comparison opens with a readable **Summary**, while the
+separate **Migrate** view contains the table-action checkboxes and runs only the
+items you select. Row values are not compared or synchronized.
+
+Opening a procedure, function, view, trigger or event creates a reusable object
+definition tab instead of treating it as an ad-hoc query. LakeDB prepares a
+reviewable `DROP` + `CREATE` script with the required delimiters, applies the
+connection's production safeguards and reuses the existing tab when the same
+object is opened again.
+
+![Choose the Beta 5.2 comparison scope](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/releases/beta5.2/database-comparison-scope-1920x1080.png)
+
 ## SQLite in Beta 5.1
 
 Open local `.db`, `.sqlite` and `.sqlite3` files beside MySQL and MariaDB

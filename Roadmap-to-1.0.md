@@ -1,6 +1,6 @@
 # Roadmap to 1.0
 
-![LakeDB Beta 5.1 multi-engine roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/roadmap/lakedb-roadmap-beta-5.1.png)
+![LakeDB Beta 5.2 review-first roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/roadmap/lakedb-roadmap-beta-5.2.png)
 
 ## Foundation → Beta 3 → Beta 4 → Beta 5 → 1.0
 
@@ -9,14 +9,15 @@
 | **SQL foundation** | Independent workspaces, schema-aware editing, safe data tools, database operations and recovery. |
 | **Beta 3** | QuerIA natural-language documents, grounded SQL, visible review, explicit local execution and privacy opt-in. |
 | **Beta 4 — complete** | Reusable business context, Normal and Agentic generation, cross-database relationships, structure and index inspection, `EXPLAIN` review and Beta Tester feedback. |
-| **Beta 5 — current** | SQLite beside MySQL/MariaDB, explicit engine capabilities, local diagnostics, reviewable AI correction and hardened migrations. |
+| **Beta 5.2 — current** | Selective database comparison, separated review and migration actions, reusable object definitions and explicit production writes. |
 | **1.0 — direction** | Measured quality, trusted signing and distribution, compatibility validation, accessibility and product polish. |
 
 The roadmap is direction, not a fixed schedule.
 
-Beta 5.1 extends the complete workspace to local SQLite files while preserving
-engine-specific boundaries. Internal upgrades validate their migration ledger
-and schema, create a safety backup and roll back on failure.
+Beta 5.2 makes database work review-first: choose the objects and checks that
+matter, inspect a readable summary, and move to explicit migration actions only
+when ready. Definitions for views, routines, triggers and events retain their
+connection context and production safeguards.
 
 ## Gates before 1.0
 

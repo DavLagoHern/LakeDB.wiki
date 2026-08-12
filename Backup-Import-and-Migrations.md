@@ -29,10 +29,30 @@ SQL files are size-checked before being loaded. Before a restore, LakeDB writes 
 
 Before local settings migrations, LakeDB creates a versioned SQLite snapshot next to its local database. Automated upgrade tests cover the original schema through the current schema and verify that connection, preference and session data survive.
 
-Schema comparison reports missing, extra or different tables and can expand
-each changed table to show column, index and foreign-key drift. Column types,
-nullability, defaults, auto-increment and collation are compared alongside
-table engine, charset, collation and row counts. It is not yet a full
-row-by-row data synchronization tool.
+## Selective comparison and migration
+
+For MySQL and MariaDB, **Database Tools → Compare and migrate** lets you choose
+the scope before analysis:
+
+- object types: tables, views, procedures, functions, triggers and events;
+- table definitions and structure; and
+- table row counts.
+
+The shortcuts **Tables only** and **All objects** make common scopes immediate.
+The **Summary** view reports objects missing from either side, different
+definitions and equal definitions. Tables can expand to show column, index and
+foreign-key drift, including types, nullability, defaults, auto-increment,
+engine, charset and collation.
+
+The separate **Migrate** view contains the actionable table checkboxes. Select
+only the table changes you intend to apply and then run them explicitly;
+completion or failure feedback stays visible inside the migration workspace.
+Views, routines, triggers and events are definition-comparison targets in Beta
+5.2, not bulk migration actions. Open one of those objects in its definition
+tab to review and apply its generated `DROP` + `CREATE` script safely.
+
+Row-count comparison answers whether table sizes differ. LakeDB does not read,
+compare or synchronize individual row values, so this is not a row-by-row data
+synchronization tool.
 
 Before a significant migration, create and test an independent backup, rehearse in a non-production environment, verify permissions/charset/collation/server versions, and validate the final data before enabling traffic.

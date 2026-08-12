@@ -1,6 +1,6 @@
 # Compatibility
 
-This is the conservative support baseline for LakeDB Beta 5.1 and the intended 1.0 foundation.
+This is the conservative support baseline for LakeDB Beta 5.2 and the intended 1.0 foundation.
 
 ## Desktop systems
 

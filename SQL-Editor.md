@@ -24,6 +24,23 @@ When tabs no longer fit, use the compact previous/next controls or the all-tabs 
 
 The object explorer complements completion: click a table once to open it below, or double-click deliberately to insert its quoted name at the current SQL cursor.
 
+## Object definition tabs
+
+Open a view, procedure, function, trigger or event from the object explorer to
+inspect it in a dedicated definition tab. LakeDB wraps the server definition in
+a reviewable script with the appropriate `DROP` statement, `CREATE` statement
+and delimiters, so executing the document replaces the object cleanly instead
+of running an incomplete query fragment.
+
+The same object is opened only once per connection. Selecting it again focuses
+the existing tab, including its current edits and cursor position. Definition
+writes use the same confirmation policy as other write or DDL operations, with
+the additional safeguards configured for production connections.
+
+The explorer search can be shared across open connections with its discreet
+checkbox. Turn sharing off when each connection should keep an independent
+search term.
+
 ## Formatting
 
 The **Format** button cycles between **Compact** and **Expanded** styles. Use the small settings control at the end of the button to choose and remember the starting style. Expanded formatting places stored-procedure parameters, inserted columns and `VALUES` expressions on separate lines. Both styles preserve strings, comments, quoted identifiers and commas inside function calls.
