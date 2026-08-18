@@ -43,7 +43,23 @@ search term.
 
 ## Formatting
 
-The **Format** button cycles between **Compact** and **Expanded** styles. Use the small settings control at the end of the button to choose and remember the starting style. Expanded formatting places stored-procedure parameters, inserted columns and `VALUES` expressions on separate lines. Both styles preserve strings, comments, quoted identifiers and commas inside function calls.
+The **Format** button applies the selected style. Its settings menu keeps the
+existing **Compact** and **Expanded** modes and adds **Custom: My Style** after
+you save a personal profile. Use the pencil action beside the custom style to
+adjust it.
+
+The style learner has separate tabs for `SELECT`, `INSERT`, `UPDATE` and
+`DELETE`. Paste or type one representative formatted statement in each tab;
+the rules detected for that statement type update immediately. LakeDB can
+infer tabs or spaces, indentation width, keyword case, comma placement, clause
+breaks, list layout, `JOIN`/`ON`, `WHERE` predicates, `GROUP BY`, `ORDER BY`,
+`INSERT ... VALUES`, `INSERT ... SELECT`, `UPDATE ... SET` and common
+`DELETE` layouts. Saving creates **Custom: My Style**.
+
+Learning and formatting are local, fast and deterministic. Examples are not
+sent to QuerIA or any external service. Very unusual vendor syntax, deeply
+nested procedural SQL and conflicting examples can still require a simpler,
+more representative example.
 
 ## Execution
 

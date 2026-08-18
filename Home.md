@@ -4,21 +4,18 @@
 
 <p align="center">Currently supporting MySQL, MariaDB and SQLite.</p>
 
-## Comparison and object definitions in Beta 5.2
+## Community feedback update in Beta 5.3
 
-Database Tools now lets you choose exactly what to analyze: tables, views,
-procedures, functions, triggers and events. Table checks can include structure,
-row counts or both. The comparison opens with a readable **Summary**, while the
-separate **Migrate** view contains the table-action checkboxes and runs only the
-items you select. Row values are not compared or synchronized.
+LakeDB can learn your preferred SQL formatting from separate `SELECT`,
+`INSERT`, `UPDATE` and `DELETE` examples. Detected rules appear while you type
+and can be saved as **Custom: My Style**. Analysis is local and deterministic:
+examples are never sent to QuerIA or another service, and Compact and Expanded
+remain available unchanged. See [SQL Editor](SQL-Editor) and the original
+[community Discussion #25](https://github.com/DavLagoHern/LakeDB/discussions/25).
 
-Opening a procedure, function, view, trigger or event creates a reusable object
-definition tab instead of treating it as an ad-hoc query. LakeDB prepares a
-reviewable `DROP` + `CREATE` script with the required delimiters, applies the
-connection's production safeguards and reuses the existing tab when the same
-object is opened again.
-
-![Choose the Beta 5.2 comparison scope](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/releases/beta5.2/database-comparison-scope-1920x1080.png)
+Beta 5.3 also identifies the exact failed statement in a script while keeping
+completed results, remembers export folders and table column widths, and lets
+you hide noisy tables locally in Object Explorer.
 
 ## SQLite in Beta 5.1
 

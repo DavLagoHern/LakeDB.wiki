@@ -9,15 +9,15 @@
 | **SQL foundation** | Independent workspaces, schema-aware editing, safe data tools, database operations and recovery. |
 | **Beta 3** | QuerIA natural-language documents, grounded SQL, visible review, explicit local execution and privacy opt-in. |
 | **Beta 4 — complete** | Reusable business context, Normal and Agentic generation, cross-database relationships, structure and index inspection, `EXPLAIN` review and Beta Tester feedback. |
-| **Beta 5.2 — current** | Selective database comparison, separated review and migration actions, reusable object definitions and explicit production writes. |
+| **Beta 5.3 — current** | Local learned SQL formatting, precise script failures and remembered table workflow preferences. |
 | **1.0 — direction** | Measured quality, trusted signing and distribution, compatibility validation, accessibility and product polish. |
 
 The roadmap is direction, not a fixed schedule.
 
-Beta 5.2 makes database work review-first: choose the objects and checks that
-matter, inspect a readable summary, and move to explicit migration actions only
-when ready. Definitions for views, routines, triggers and events retain their
-connection context and production safeguards.
+Beta 5.3 responds to community feedback with deterministic formatting learned
+from local examples. It also improves script error navigation and remembers
+small workflow preferences without changing the existing review and production
+safeguards.
 
 ## Gates before 1.0
 
