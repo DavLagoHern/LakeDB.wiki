@@ -8,6 +8,7 @@ The Releases page keeps the current build, the previous patch and the previous m
 
 | Version                                                                          | Main theme                                                                |
 | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| [Beta 5.4](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.5.4)     | Relationship maps, system schemas and reviewable access management        |
 | [Beta 5.3.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.5.3.1) | Large-value editor polish and persistent Object Explorer searches         |
 | [Beta 5.3](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.5.3.0)   | Local learned SQL formatting and community workflow improvements          |
 | [Beta 5.2.4](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.5.2.4) | QuerIA plan upgrades, Patreon refresh and reliable logout transitions     |

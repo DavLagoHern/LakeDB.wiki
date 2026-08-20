@@ -1,6 +1,6 @@
 # Roadmap to 1.0
 
-![LakeDB Beta 5.2 review-first roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/roadmap/lakedb-roadmap-beta-5.2.png)
+![LakeDB Beta 5.4 visible database context roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/roadmap/lakedb-roadmap-beta-5.4.png)
 
 ## Foundation → Beta 3 → Beta 4 → Beta 5 → 1.0
 
@@ -9,15 +9,15 @@
 | **SQL foundation** | Independent workspaces, schema-aware editing, safe data tools, database operations and recovery. |
 | **Beta 3** | QuerIA natural-language documents, grounded SQL, visible review, explicit local execution and privacy opt-in. |
 | **Beta 4 — complete** | Reusable business context, Normal and Agentic generation, cross-database relationships, structure and index inspection, `EXPLAIN` review and Beta Tester feedback. |
-| **Beta 5.3 — current** | Local learned SQL formatting, precise script failures and remembered table workflow preferences. |
+| **Beta 5.4 — current** | Visual relationships, browsable system schemas and reviewable MySQL/MariaDB access management. |
 | **1.0 — direction** | Measured quality, trusted signing and distribution, compatibility validation, accessibility and product polish. |
 
 The roadmap is direction, not a fixed schedule.
 
-Beta 5.3 responds to community feedback with deterministic formatting learned
-from local examples. It also improves script error navigation and remembers
-small workflow preferences without changing the existing review and production
-safeguards.
+Beta 5.4 makes relationships, system metadata and database access easier to
+see. Real foreign keys remain distinct from LakeDB-only links, system schemas
+stay grouped away from user databases and supported privilege changes retain
+explicit SQL review and production safeguards.
 
 ## Gates before 1.0
 

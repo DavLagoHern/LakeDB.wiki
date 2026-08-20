@@ -4,6 +4,19 @@
 
 <p align="center">Currently supporting MySQL, MariaDB and SQLite.</p>
 
+## Visible database context in Beta 5.4
+
+Open **View relationships** from a MySQL or MariaDB database in Object Explorer
+to see real foreign keys and LakeDB-only relationships in one map. Real
+constraints use solid lines; local relationships stay dashed, never alter the
+database and are marked stale when a referenced table or column disappears.
+Drag tables, pan the canvas and zoom with the mouse wheel.
+
+MySQL and MariaDB system schemas now live in a collapsible group at the bottom
+of Object Explorer, with `INFORMATION_SCHEMA` first. Beta 5.4 also adds
+reviewable user and privilege management for connected accounts that have the
+required server permissions.
+
 ## Community feedback update in Beta 5.3
 
 LakeDB can learn your preferred SQL formatting from separate `SELECT`,
