@@ -6,6 +6,8 @@
 
 ## Visible database context in Beta 5.4
 
+![LakeDB Beta 5.4 community feedback update](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/releases/beta5.4/beta-5.4-release-1920x1080.png)
+
 Open **View relationships** from a MySQL or MariaDB database in Object Explorer
 to see real foreign keys and LakeDB-only relationships in one map. Real
 constraints use solid lines; local relationships stay dashed, never alter the
