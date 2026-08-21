@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/lakedb-logo.png" width="480" alt="LakeDB"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/lakedb-logo.png" width="480" alt="LakeDB"></p>
 
 <p align="center"><strong>A local-first, multi-database desktop client with reviewable AI.</strong></p>
 

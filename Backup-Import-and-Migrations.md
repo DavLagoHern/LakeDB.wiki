@@ -29,6 +29,19 @@ SQL files are size-checked before being loaded. Before a restore, LakeDB writes 
 
 Before local settings migrations, LakeDB creates a versioned SQLite snapshot next to its local database. Automated upgrade tests cover the original schema through the current schema and verify that connection, preference and session data survive.
 
+### PostgreSQL tools
+
+Beta 6 can back up and restore a selected PostgreSQL schema, create a recovery
+backup before restore, compare PostgreSQL tables and copy a table
+transactionally between PostgreSQL connections. Native copies retain required
+custom types, secondary indexes, comments, foreign keys and identity or
+`serial` sequence state.
+
+LakeDB restricts the PostgreSQL restore statement set and keeps all generated
+SQL reviewable. Cross-engine MySQL/PostgreSQL conversion is intentionally
+unavailable until a type-safe conversion path exists. Foreign tables can be
+inspected but are not declared as complete design or migration targets.
+
 ## Selective comparison and migration
 
 For MySQL and MariaDB, **Database Tools → Compare and migrate** lets you choose

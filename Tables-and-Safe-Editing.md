@@ -41,6 +41,11 @@ LakeDB also matches common MySQL types with appropriate inline controls:
 
 Edits can be applied only when LakeDB can identify exactly one row through a primary key or a complete `UNIQUE` index without nullable columns. If the server rejects a value or the row cannot be changed safely, LakeDB keeps the pending edit and exposes the generated SQL/error for review instead of silently discarding it.
 
+PostgreSQL editing uses double-quoted identifiers and parameterized values.
+JSONB, arrays, UUID, numeric, temporal and binary values are validated with
+PostgreSQL semantics. Identity and legacy `serial` columns are detected without
+treating generated values as an editable row identity by themselves.
+
 ## Conflict detection and rollback
 
 LakeDB starts a transaction, locks each target row and compares its original values. If another user changed it, or a mutation affects anything other than one row, the complete batch is rolled back and the local buffer remains available for review.
