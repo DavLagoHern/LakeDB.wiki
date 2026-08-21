@@ -2,22 +2,20 @@
 
 <p align="center"><strong>A local-first, multi-database desktop client with reviewable AI.</strong></p>
 
-<p align="center">Currently supporting MySQL, MariaDB and SQLite.</p>
+<p align="center">Currently supporting PostgreSQL, MySQL, MariaDB and SQLite.</p>
 
-## Visible database context in Beta 5.4
+## Native PostgreSQL in Beta 6
 
-![LakeDB Beta 5.4 community feedback update](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/releases/beta5.4/beta-5.4-release-1920x1080.png)
+![LakeDB Beta 6 native PostgreSQL](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/releases/beta6/lakedb-beta-6-postgresql-1920x1080.png)
 
-Open **View relationships** from a MySQL or MariaDB database in Object Explorer
-to see real foreign keys and LakeDB-only relationships in one map. Real
-constraints use solid lines; local relationships stay dashed, never alter the
-database and are marked stale when a referenced table or column disappears.
-Drag tables, pan the canvas and zoom with the mouse wheel.
+Connect to PostgreSQL directly or through SSH with PostgreSQL-specific TLS and
+authentication. Browse databases, schemas and `search_path`, then inspect
+tables, views, materialized views, functions, procedures, sequences and types.
 
-MySQL and MariaDB system schemas now live in a collapsible group at the bottom
-of Object Explorer, with `INFORMATION_SCHEMA` first. Beta 5.4 also adds
-reviewable user and privilege management for connected accounts that have the
-required server permissions.
+Safe editing uses stable identities and optimistic conflict checks. Exports,
+table design, plans, schema backup/restore, comparison, transactional table
+copy, operations, roles, QuerIA and AI correction all follow PostgreSQL
+semantics and retain explicit review. See [PostgreSQL](PostgreSQL).
 
 ## Community feedback update in Beta 5.3
 

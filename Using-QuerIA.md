@@ -1,7 +1,7 @@
 # Using QuerIA
 
 QuerIA is LakeDB's optional natural-language query workflow. It prepares SQL
-against MySQL or MariaDB metadata and always shows the statement before
+against PostgreSQL, MySQL, MariaDB or SQLite metadata and always shows the statement before
 execution.
 
 ## Activate it
@@ -76,8 +76,8 @@ of stopping the workflow with repeated questions.
 
 ## Supported statements
 
-- queries and inspection: `SELECT`, `SHOW`, `DESCRIBE`, `EXPLAIN`;
-- data changes: `INSERT`, `UPDATE`, `DELETE`, `REPLACE`;
+- queries and inspection: engine-supported `SELECT`, `SHOW`, `DESCRIBE` and `EXPLAIN` forms;
+- data changes: `INSERT`, `UPDATE`, `DELETE` and supported engine-specific forms;
 - schema changes: `CREATE`, `ALTER`, `DROP`, `TRUNCATE`, `RENAME`.
 
 LakeDB rejects multiple statements, privilege changes, server administration,

@@ -4,7 +4,7 @@
 
 Download the latest build from the official [Releases](https://github.com/DavLagoHern/LakeDB/releases) page. Every package has a matching `.sha256` checksum.
 
-Check [Compatibility](Compatibility) for the supported operating systems, architectures and MySQL/MariaDB server lines.
+Check [Compatibility](Compatibility) for supported operating systems, architectures and PostgreSQL/MySQL/MariaDB server lines.
 
 ## macOS Apple Silicon
 

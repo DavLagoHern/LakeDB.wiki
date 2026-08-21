@@ -4,7 +4,7 @@
 
 ## 1. Create a connection
 
-Select **New connection**, choose MySQL, MariaDB or SQLite and enter the fields
+Select **New connection**, choose PostgreSQL, MySQL, MariaDB or SQLite and enter the fields
 shown for that engine. Server connections use a host, port and username;
 SQLite uses an absolute local `.db`, `.sqlite` or `.sqlite3` file path and
 needs no password. Select **Test** before saving, or **Connect** to save and
@@ -17,9 +17,10 @@ Choose Local, Development, Staging or Production. Environment colors make server
 ## 3. Explore the database
 
 LakeDB loads the namespaces and object categories supported by the active
-engine. MySQL/MariaDB include databases, tables, views, procedures, functions,
-triggers and events; SQLite includes attached namespaces, tables, views and
-triggers. Click a table once to open its data in the lower workspace. While
+engine. PostgreSQL includes databases, schemas, tables, views, materialized
+views, functions, procedures, sequences and types; MySQL/MariaDB include
+databases, tables, views, procedures, functions, triggers and events; SQLite
+includes attached namespaces, tables, views and triggers. Click a table once to open its data in the lower workspace. While
 writing SQL, double-click a table deliberately to insert its quoted name at
 the current cursor.
 

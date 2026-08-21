@@ -7,6 +7,7 @@
 ### Use LakeDB
 
 - [Connections, SSL and SSH](Connections-SSL-and-SSH)
+- [PostgreSQL](PostgreSQL)
 - [SQLite Files](SQLite-Files)
 - [Using QuerIA](Using-QuerIA)
 - [SQL Editor](SQL-Editor)

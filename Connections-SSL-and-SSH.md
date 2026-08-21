@@ -18,12 +18,13 @@ Connections without an assigned folder are always available under the virtual **
 
 ## TLS/SSL
 
-TLS and SSH apply to MySQL and MariaDB server connections. SQLite connections
+TLS and SSH apply to PostgreSQL, MySQL and MariaDB server connections. SQLite connections
 open a local file and do not show network or credential fields.
 
 - **Disabled:** connect without TLS.
-- **Preferred:** use TLS when the server provides it.
-- **Required:** refuse non-TLS connections.
+- **Preferred/Required:** negotiate TLS or refuse non-TLS connections.
+- **PostgreSQL verify modes:** validate the certificate authority and,
+  optionally, the configured server hostname.
 
 You can provide a PEM certificate authority and control server certificate verification. Use required TLS with verification enabled for sensitive environments.
 
@@ -37,7 +38,7 @@ Choose one of three connection routes:
 
 When using an integrated tunnel, the database host and port are the address as
 seen from the SSH server. On many shared hosting services this is
-`localhost:3306`.
+`localhost:3306` for MySQL/MariaDB or `localhost:5432` for PostgreSQL.
 
 ## Automatic reconnection
 
