@@ -9,19 +9,12 @@ Check [Compatibility](Compatibility) for supported operating systems, architectu
 ## macOS Apple Silicon
 
 Download the `mac-arm64` DMG or ZIP. Open the DMG, or extract the ZIP, and move
-`LakeDB.app` to Applications. The beta has an integrity-preserving ad-hoc
-signature, but it is not yet signed with a trusted Apple Developer ID or
-notarized.
+`LakeDB.app` to Applications. macOS packages are signed with LakeDB's Apple
+Developer ID and notarized by Apple. Gatekeeper can therefore verify the
+publisher and the notarization ticket on first launch.
 
-On first launch:
-
-1. Try to open LakeDB once and close the security warning.
-2. Open **System Settings → Privacy & Security**.
-3. Scroll to Security and choose **Open Anyway** next to LakeDB.
-4. Authenticate if requested, then confirm **Open**.
-
-macOS saves that approval for this copy of LakeDB. Only approve a package
-downloaded from the official release whose SHA-256 matches.
+Only open a package downloaded from the official release whose SHA-256
+matches.
 
 ## Windows x64
 

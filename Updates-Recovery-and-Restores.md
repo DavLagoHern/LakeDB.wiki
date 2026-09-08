@@ -40,7 +40,7 @@ If an update cannot start, preserve the profile directory and the pre-migration 
 From LakeDB 0.8.2 onwards, an update notification includes **Download update** as well as **View release**. LakeDB downloads the package for the current platform into `Downloads/LakeDB Updates`, shows live progress and verifies it against the SHA-256 file published with the release. Installation controls remain disabled until verification succeeds.
 
 - **Windows:** select **Open installer**. LakeDB opens the normal verified NSIS setup and remains running, so setup stays visible and any installation problem can be reported. Complete setup, then restart LakeDB.
-- **macOS:** select **Open DMG**, then replace LakeDB in Applications. Silent replacement requires the signed/notarized 1.0 distribution.
+- **macOS:** select **Open DMG**, then replace LakeDB in Applications. The downloaded package is Developer ID signed and notarized by Apple.
 - **Linux:** select **Launch AppImage** to make the verified package executable, close LakeDB and start the new AppImage.
 
 Downloads can be cancelled or retried. A checksum mismatch, incomplete transfer, unexpected package name or unofficial download URL is rejected.
@@ -49,10 +49,7 @@ LakeDB 0.8.0 and 0.8.1 only open the release page, so moving to 0.8.2 requires o
 
 ## Beta signing notice
 
-The current pre-1.0 beta does not yet use trusted distribution certificates.
-macOS packages have an ad-hoc integrity signature but are not Developer ID
-signed or notarized, while Windows packages remain unsigned. Gatekeeper or
-SmartScreen may therefore warn on first launch. Download only from the official
-[Releases](https://github.com/DavLagoHern/LakeDB/releases) page and compare the
-SHA-256 checksum. Stable 1.0+ publication is configured to require trusted
-macOS/Windows signing and Apple notarization.
+macOS packages are Developer ID signed and notarized by Apple. Windows beta
+packages remain unsigned, so SmartScreen may warn on first launch. Download
+only from the official [Releases](https://github.com/DavLagoHern/LakeDB/releases)
+page and compare the SHA-256 checksum.

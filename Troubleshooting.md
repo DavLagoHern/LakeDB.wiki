@@ -2,13 +2,11 @@
 
 ## The application is blocked on first launch
 
-The current pre-1.0 beta is not yet signed with trusted Apple/Windows
-distribution certificates.
+macOS packages are signed and notarized; Windows beta packages remain unsigned.
 
-- **macOS:** move LakeDB to Applications and try to open it once. Then open
-  **System Settings → Privacy & Security**, scroll to Security, choose
-  **Open Anyway** and confirm **Open**. The ad-hoc signature protects the
-  package structure, but it does not replace Apple Developer ID notarization.
+- **macOS:** move LakeDB to Applications and open it normally. If Gatekeeper
+  shows a warning, confirm that the package came from the official release and
+  its SHA-256 matches before continuing.
 - **Windows:** verify that the EXE came from the official LakeDB release and
   that its SHA-256 matches. In Microsoft Defender SmartScreen choose
   **More info**, then **Run anyway**.
