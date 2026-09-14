@@ -40,12 +40,12 @@ If an update cannot start, preserve the profile directory and the pre-migration 
 From LakeDB 0.8.2 onwards, an update notification includes **Download update** as well as **View release**. LakeDB downloads the package for the current platform into `Downloads/LakeDB Updates`, shows live progress and verifies it against the SHA-256 file published with the release. Installation controls remain disabled until verification succeeds.
 
 - **Windows:** select **Open installer**. LakeDB opens the normal verified NSIS setup and remains running, so setup stays visible and any installation problem can be reported. Complete setup, then restart LakeDB.
-- **macOS:** select **Open DMG**, then replace LakeDB in Applications. The downloaded package is Developer ID signed and notarized by Apple.
+- **macOS:** from Beta 6.2 onward, select **Install and restart**. LakeDB verifies the signed ZIP, Developer ID team, application identity and exact version before replacing and reopening the installed app. The app must be in a location the current user can update.
 - **Linux:** select **Launch AppImage** to make the verified package executable, close LakeDB and start the new AppImage.
 
 Downloads can be cancelled or retried. A checksum mismatch, incomplete transfer, unexpected package name or unofficial download URL is rejected.
 
-LakeDB 0.8.0 and 0.8.1 only open the release page, so moving to 0.8.2 requires one final manual download. Windows builds 0.11.0 and 0.11.1 contain an experimental **Restart and update** action that can close LakeDB without completing setup. Upgrade those builds to 0.11.2 manually through **View release** once; later Windows updates use the visible flow above.
+LakeDB 0.8.0 and 0.8.1 only open the release page, so moving to 0.8.2 requires one final manual download. Beta 6.1 and earlier use the previous macOS DMG flow, so moving to Beta 6.2 also requires one final manual installation; Beta 6.2 can install later signed macOS updates in place. Windows builds 0.11.0 and 0.11.1 contain an experimental **Restart and update** action that can close LakeDB without completing setup. Upgrade those builds to 0.11.2 manually through **View release** once; later Windows updates use the visible flow above.
 
 ## Beta signing notice
 
