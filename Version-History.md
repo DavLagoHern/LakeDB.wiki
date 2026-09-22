@@ -8,6 +8,7 @@ The Releases page keeps the current build, the previous patch and the previous m
 
 | Version                                                                          | Main theme                                                                |
 | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| [Beta 6.3](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.6.3)     | Prioritized SQL completion, clearer maps and connectivity recovery        |
 | [Beta 6.2.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.6.2.1) | Uninterrupted typing in the JSON cell editor                              |
 | [Beta 6.2](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.6.2)     | Reliable select-all and verified in-place macOS updates                   |
 | [Beta 6.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.6.1)     | Native copy/paste, selectable result values and notarized macOS packages  |

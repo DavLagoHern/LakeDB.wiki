@@ -23,7 +23,7 @@ Do not retry repeatedly against important data. LakeDB creates a recovery backup
 
 ## A connection fails
 
-Check the host, port, username, server network access, VPN, database permissions, TLS/CA configuration and SSH key/agent. The copyable connection diagnostic distinguishes common DNS, timeout, authentication, TLS and permission errors.
+Check the host, port, username, server network access, VPN, database permissions, TLS/CA configuration and SSH key/agent. The copyable connection diagnostic distinguishes common DNS, timeout, authentication, TLS and permission errors. Beta 6.3 also offers direct actions to edit or retry the affected connection when the failure is recoverable.
 
 ## A table cannot be edited
 
@@ -45,7 +45,8 @@ customer data or confidential SQL.
 
 Open **LakeDB IA** to test the service state. If the allowance is exhausted,
 LakeDB shows when it will become available again. QuerIA documents remain on
-the device and the complete SQL client continues to work.
+the device and the complete SQL client continues to work. If LakeDB Service is
+temporarily unreachable, use **Check again** after restoring connectivity.
 
 ## Imported passwords are missing
 

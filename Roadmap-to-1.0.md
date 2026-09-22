@@ -1,6 +1,6 @@
 # Roadmap to 1.0
 
-![LakeDB Beta 6 native PostgreSQL roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/roadmap/lakedb-roadmap-beta-6.0.png)
+![LakeDB Beta 6.3 roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/roadmap/lakedb-roadmap-beta-6.3.png)
 
 ## Foundation → Beta 3 → Beta 4 → Beta 5 → Beta 6 → 1.0
 
@@ -18,6 +18,10 @@ The roadmap is direction, not a fixed schedule.
 Beta 6 adds PostgreSQL across the complete LakeDB workflow. Engine-specific
 catalogs, types, quoting and capabilities preserve explicit SQL review and
 production safeguards.
+
+Beta 6.3 adds prioritized, dialect-aware keyword completion, faster and more
+legible relationship maps across all four engines, and actionable recovery
+states when a database or LakeDB Service cannot be reached.
 
 ## Gates before 1.0
 

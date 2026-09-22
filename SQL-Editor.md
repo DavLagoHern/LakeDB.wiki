@@ -16,6 +16,10 @@ When tabs no longer fit, use the compact previous/next controls or the all-tabs 
 
 ## Schema-aware completion
 
+- Type at least two letters of a common SQL keyword to see prioritized,
+  dialect-aware suggestions, then press `Tab` to replace the prefix. Required
+  pairs such as `ORDER BY`, `GROUP BY`, `INNER JOIN` and `LEFT JOIN` are
+  inserted together.
 - Type `database.` to list matching tables and views; continue typing to filter and press Enter to accept.
 - Accepted tables receive a short unique alias automatically.
 - Type `alias.` to list columns with their data type, nullability, primary-key state and index membership.
