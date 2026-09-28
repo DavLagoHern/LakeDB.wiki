@@ -16,6 +16,18 @@ If you have connections but no folders, **Auto-generate groups** is also availab
 
 Connections without an assigned folder are always available under the virtual **Unclassified** group on Home. This group is only a view: opening it does not write a folder name or modify the saved connections.
 
+## Expired MySQL passwords
+
+From Beta 7.0, MySQL errors `1862` and `1820` open a new-password and
+confirmation dialog while connecting, testing or reconnecting. Cancel keeps
+the connection form and leaves the password unchanged. Server complexity and
+password-history errors remain visible for another attempt.
+
+After the server accepts the password, LakeDB resumes the original operation
+and securely updates a matching saved password. Passwords used without local
+storage remain transient. Password-change SQL is excluded from LakeDB query
+history and diagnostic logs. MySQL 8.4 is the validated reset baseline.
+
 ## TLS/SSL
 
 TLS and SSH apply to PostgreSQL, MySQL and MariaDB server connections. SQLite connections

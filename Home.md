@@ -4,6 +4,14 @@
 
 <p align="center">Currently supporting PostgreSQL, MySQL, MariaDB and SQLite.</p>
 
+## Password recovery and workflow polish in Beta 7.0
+
+Change an expired MySQL password directly in LakeDB, with confirmation and
+server-enforced policy checks. Wide table grids retain horizontal position,
+and activated organization accounts show their name and configured color.
+See [Connections, SSL and SSH](Connections-SSL-and-SSH) and the
+[Beta 7.0 release](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.7.0).
+
 ## Native PostgreSQL in Beta 6
 
 ![LakeDB Beta 6 native PostgreSQL](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/releases/beta6/lakedb-beta-6-postgresql-1920x1080.png)

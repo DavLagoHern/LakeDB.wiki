@@ -2,12 +2,14 @@
 
 The [complete version history](https://github.com/DavLagoHern/LakeDB/blob/main/VERSION-HISTORY.md) records every published build with concise `ADD`, `CHANGE`, `FIX` and `SECURITY` entries. The README explains the current product; the roadmap tracks larger feature milestones.
 
-The Releases page keeps the current build, the previous patch and the previous major beta line available as packaged downloads. Older rows remain as historical tagged builds without retained installers.
+Published releases and their assets are preserved; availability for historical
+builds is shown on each release page.
 
 ## Published builds
 
 | Version                                                                          | Main theme                                                                |
 | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| [Beta 7.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.7.0) | Expired-password recovery, stable wide-table browsing and organization branding |
 | [Beta 6.3](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.6.3)     | Prioritized SQL completion, clearer maps and connectivity recovery        |
 | [Beta 6.2.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.6.2.1) | Uninterrupted typing in the JSON cell editor                              |
 | [Beta 6.2](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.6.2)     | Reliable select-all and verified in-place macOS updates                   |
