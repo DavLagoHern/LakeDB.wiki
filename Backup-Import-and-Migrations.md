@@ -23,7 +23,7 @@ LakeDB tries both supported SQLyog password formats. Passwords it cannot recover
 
 ## SQL tools
 
-LakeDB can export schema structure and data, restore a SQL file, compare schemas, and copy a table's structure or data between connections. Production restore and copy operations require typing `PRODUCTION`.
+LakeDB can export schema structure and data, restore a SQL file, compare schemas, and plan selected-table migrations between connections. Production restore and migration operations retain their confirmation safeguards.
 
 SQL files are size-checked before being loaded. Before a restore, LakeDB writes a full recovery dump of the target schema and reports that path in the result. Exports stream to disk in batches so a large database dump does not have to fit entirely in application memory.
 
@@ -44,28 +44,30 @@ inspected but are not declared as complete design or migration targets.
 
 ## Selective comparison and migration
 
-For MySQL and MariaDB, **Database Tools → Compare and migrate** lets you choose
-the scope before analysis:
+For MySQL and MariaDB, **Database Tools → Compare model** checks table
+structures and selected views, procedures, functions, triggers and events
+without counting or scanning table rows. Choose **Tables** when you want to
+select one or several tables and analyze row counts, content checksums,
+structure or partitions. A checksum detects whether content differs; it does
+not enumerate individual row changes. The first 100 rows can be previewed on
+each side separately.
 
-- object types: tables, views, procedures, functions, triggers and events;
-- table definitions and structure; and
-- table row counts.
+The target database initially follows the source database name; choose another
+target manually when needed. Searchable connection and database selectors make
+the direction visible. The eye on an object shows its current target definition
+on the left and proposed target definition on the right.
 
-The shortcuts **Tables only** and **All objects** make common scopes immediate.
-The **Summary** view reports objects missing from either side, different
-definitions and equal definitions. Tables can expand to show column, index and
-foreign-key drift, including types, nullability, defaults, auto-increment,
-engine, charset and collation.
+The **Migrate** view excludes equal objects. Select tables and object
+definitions, then choose Structure and optional Data for each eligible table.
+The Data column has a select-all control for visible eligible tables. Supported
+MySQL/MariaDB changes to an existing table generate `ALTER TABLE`; missing
+tables generate `CREATE TABLE`. Partition changes require a separate migration.
+Foreign-key restrictions may prevent a structural change on the server.
 
-The separate **Migrate** view contains the actionable table checkboxes. Select
-only the table changes you intend to apply and then run them explicitly;
-completion or failure feedback stays visible inside the migration workspace.
-Views, routines, triggers and events are definition-comparison targets in Beta
-5.2, not bulk migration actions. Open one of those objects in its definition
-tab to review and apply its generated `DROP` + `CREATE` script safely.
-
-Row-count comparison answers whether table sizes differ. LakeDB does not read,
-compare or synchronize individual row values, so this is not a row-by-row data
-synchronization tool.
+Use **Run selected** to review and explicitly execute the plan, or **Export SQL**
+to choose statement types and save a script for manual review and execution.
+Generated INSERT and optional replacement DELETE actions follow the selected
+plan; they are not a row-by-row diff. MySQL DDL commits immediately, so an
+earlier structural change is not rolled back if a later operation fails.
 
 Before a significant migration, create and test an independent backup, rehearse in a non-production environment, verify permissions/charset/collation/server versions, and validate the final data before enabling traffic.

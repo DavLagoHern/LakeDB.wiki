@@ -9,6 +9,7 @@ builds is shown on each release page.
 
 | Version                                                                          | Main theme                                                                |
 | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| [Beta 7.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.7.1) | Custom shortcuts, clearer history and reviewable database migrations |
 | [Beta 7.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.7.0) | Expired-password recovery, stable wide-table browsing and organization branding |
 | [Beta 6.3](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.6.3)     | Prioritized SQL completion, clearer maps and connectivity recovery        |
 | [Beta 6.2.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.6.2.1) | Uninterrupted typing in the JSON cell editor                              |

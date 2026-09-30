@@ -4,6 +4,13 @@
 
 <p align="center">Currently supporting PostgreSQL, MySQL, MariaDB and SQLite.</p>
 
+## Reviewable changes and workspace controls in Beta 7.1
+
+Customize shortcuts, inspect clearer query history and server information,
+compare database models without a row scan, and analyze only the tables you
+choose. Review migrations before execution or export SQL for manual review.
+See the [Beta 7.1 release](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.7.1).
+
 ## Password recovery and workflow polish in Beta 7.0
 
 Change an expired MySQL password directly in LakeDB, with confirmation and
