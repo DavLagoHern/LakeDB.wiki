@@ -68,7 +68,9 @@ more representative example.
 ## Execution
 
 - Run selected text, the statement under the cursor, or the entire script.
-- Cancel an active server query with `KILL QUERY`.
+- Cancel an active query through the engine's cancellation mechanism;
+  MySQL/MariaDB use `KILL QUERY`, PostgreSQL uses native cancellation and SQLite
+  interrupts the tab worker.
 - Multi-statement scripts are split and run sequentially without enabling the driver's unsafe `multipleStatements` option.
 - Use **Explain** for the current statement or selection. LakeDB highlights full scans, filesorts, temporary-table steps, estimated rows and indexed steps.
 - Use **Explain → Analyze with real execution** only for a single read-only `SELECT`. LakeDB validates this in both the interface and Main process because the server executes the query during analysis.
@@ -77,6 +79,19 @@ more representative example.
 Successful execution opens **Results** automatically. A failed execution opens
 **Errors**, even when the lower panel was previously showing DDL, History or
 Messages.
+
+### Objects refresh after SQL changes
+
+From Beta 7.2, successful metadata-changing statements such as `CREATE`,
+`ALTER`, `DROP` and `RENAME` automatically refresh the object explorer. The
+refresh reflects completed statements even if a later statement in the same
+script fails. Commit and rollback refresh metadata as well, so transactional
+DDL can be reflected after the transaction ends.
+
+Manual refresh, including the default **F5** shortcut, bypasses cached catalog
+entries. Ordinary read-only SELECT execution does not trigger this additional
+metadata refresh. Refreshing the explorer reads catalog information; it does
+not scan table contents.
 
 ## Results
 

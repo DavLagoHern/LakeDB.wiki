@@ -2,115 +2,75 @@
 
 <p align="center"><strong>A local-first, multi-database desktop client with reviewable AI.</strong></p>
 
-<p align="center">Currently supporting PostgreSQL, MySQL, MariaDB and SQLite.</p>
+<p align="center">PostgreSQL · MySQL · MariaDB · SQLite</p>
 
-## Reviewable changes and workspace controls in Beta 7.1
+![LakeDB Beta 7.2 — Structure first, data by choice](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/releases/beta7.2/lakedb-beta-7.2-1920x1080.png)
 
-Customize shortcuts, inspect clearer query history and server information,
-compare database models without a row scan, and analyze only the tables you
-choose. Review migrations before execution or export SQL for manual review.
-See the [Beta 7.1 release](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.7.1).
+## Current release: Beta 7.2
 
-## Password recovery and workflow polish in Beta 7.0
+Create or alter an object in SQL and see the explorer refresh automatically,
+including changes completed before a later script error. Table comparison
+starts with structure; exact row counts and content checksums are explicit
+choices. Results say which checks matched, and migration plans explain **Merge**
+and **Replace data** before execution.
 
-Change an expired MySQL password directly in LakeDB, with confirmation and
-server-enforced policy checks. Wide table grids retain horizontal position,
-and activated organization accounts show their name and configured color.
-See [Connections, SSL and SSH](Connections-SSL-and-SSH) and the
-[Beta 7.0 release](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.7.0).
-
-## Native PostgreSQL in Beta 6
-
-![LakeDB Beta 6 native PostgreSQL](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/releases/beta6/lakedb-beta-6-postgresql-1920x1080.png)
-
-Connect to PostgreSQL directly or through SSH with PostgreSQL-specific TLS and
-authentication. Browse databases, schemas and `search_path`, then inspect
-tables, views, materialized views, functions, procedures, sequences and types.
-
-Safe editing uses stable identities and optimistic conflict checks. Exports,
-table design, plans, schema backup/restore, comparison, transactional table
-copy, operations, roles, QuerIA and AI correction all follow PostgreSQL
-semantics and retain explicit review. See [PostgreSQL](PostgreSQL).
-
-## Community feedback update in Beta 5.3
-
-LakeDB can learn your preferred SQL formatting from separate `SELECT`,
-`INSERT`, `UPDATE` and `DELETE` examples. Detected rules appear while you type
-and can be saved as **Custom: My Style**. Analysis is local and deterministic:
-examples are never sent to QuerIA or another service, and Compact and Expanded
-remain available unchanged. See [SQL Editor](SQL-Editor) and the original
-[community Discussion #25](https://github.com/DavLagoHern/LakeDB/discussions/25).
-
-Beta 5.3 also identifies the exact failed statement in a script while keeping
-completed results, remembers export folders and table column widths, and lets
-you hide noisy tables locally in Object Explorer.
-
-## SQLite in Beta 5.1
-
-Open local `.db`, `.sqlite` and `.sqlite3` files beside MySQL and MariaDB
-connections. SQLite workspaces support tables, views, triggers, transactional
-SQL, safe row editing, `EXPLAIN QUERY PLAN`, local diagnostics and reviewable
-AI help.
-
-LakeDB shows only capabilities supported by the active engine. SQLite does not
-currently expose server monitoring, SSH/TLS, database dump/restore, schema
-comparison or table copy. Read [SQLite Files](SQLite-Files) for the exact
-boundary and the safe way to inspect a copy of LakeDB's internal schema.
-
-## QuerIA Agent Mode in Beta 4.0
-
-QuerIA brings natural language into the normal LakeDB query workflow. Use
-**Normal** generation for a direct SQL draft or **Agentic** generation when the
-answer may require more tables, relationships or index review.
-
-![LakeDB Beta 4.0 QuerIA Agent Mode](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/releases/beta4/agent-mode.png)
-
-Agentic generation can inspect relevant structures across accessible
-databases, review keys and indexes, relate sources and validate `SELECT` plans
-with `EXPLAIN`. It then returns visible SQL. Nothing runs automatically.
-
-Read [Using QuerIA](Using-QuerIA) before enabling the beta.
-
-## Private until you opt in
-
-QuerIA starts disabled. LakeDB makes no request to LakeDB Service until you
-review the privacy notice and beta terms and choose **Activate and try
-QuerIA**. Activation remains available later in **Settings**.
-
-Database credentials, rows and query results are never sent. Questions,
-selected business context, generated SQL, schema metadata and table names are
-processed temporarily and are not retained. Reusable context profiles remain
-stored locally. See [Privacy](Privacy) for the exact boundary.
-
-## Still the complete LakeDB workspace
-
-Every connection keeps its own SQL and QuerIA editors, object explorer, table
-tabs, result workspace and active schema. Beta 4 also adds connection search
-on Home and in the connection picker.
-
-![Multiple connections with independent SQL and table tabs](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/multitab.png)
-
-The complete client includes schema-aware SQL completion, safe table editing,
-Explain plans, transactions, Quick Open, streaming exports, backup, restore,
-schema comparison and Migration Studio on macOS, Windows and Linux.
-
-## Beta Tester
-
-Request Beta Tester access from **Settings → Account**. Add an alias, email and
-a short description of the workflow you want to test. Do not include
-credentials, customer data or confidential SQL.
+Beta 7.2 also avoids false foreign-key differences caused only by different
+local schema names and preserves your permission scope when refreshing access
+details. Read the [release notes](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.7.2)
+and the [comparison and migration guide](Backup-Import-and-Migrations).
 
 ## Start here
 
-1. [Install LakeDB](Installation).
+1. [Install LakeDB](Installation) and check [Compatibility](Compatibility).
 2. Follow [Getting Started](Getting-Started).
-3. Configure [connections, SSL and SSH](Connections-SSL-and-SSH).
-4. Learn [Using QuerIA](Using-QuerIA).
-5. Learn the complete [SQL Editor](SQL-Editor).
+3. Configure [connections, SSL and SSH](Connections-SSL-and-SSH), or open a
+   [SQLite file](SQLite-Files).
+4. Learn the [SQL Editor](SQL-Editor) and [Tables and Safe Editing](Tables-and-Safe-Editing).
 
-## Help
+## Your workspace
 
-- [Troubleshooting](Troubleshooting)
-- [Frequently Asked Questions](Frequently-Asked-Questions)
-- [Roadmap to 1.0](Roadmap-to-1.0)
+Each connection keeps its own SQL tabs, table tabs, selected namespace and
+layout. LakeDB restores documents and session state; production connections
+return disconnected and reconnect when you choose them.
+
+![Multiple connections with independent SQL and table tabs](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/assets/screenshots/multitab.png)
+
+The client includes schema-aware completion, personal SQL formatting,
+configurable shortcuts, filtered history, Explain plans, transactions, Quick
+Open, streaming exports and database tools. Features follow each engine's
+capabilities: [PostgreSQL](PostgreSQL) has a native runtime, while
+[SQLite](SQLite-Files) works with local files and omits unsupported server tools.
+
+Use [Backup, Import and Migrations](Backup-Import-and-Migrations) for importing
+SQLyog or DBeaver profiles, configuration recovery and reviewable database
+changes. Structure comparison queries metadata; optional counts, checksums and
+data copies can still be expensive. Review the work before running it against
+a production database.
+
+## Optional, reviewable AI
+
+QuerIA starts disabled. You can activate it after reviewing the privacy notice
+and beta terms in **Settings**. Normal generation returns a direct SQL draft;
+Agentic generation can inspect relevant structures, relationships, indexes and
+SELECT plans before returning visible SQL. Execution always remains explicit.
+
+Credentials, rows and query results are never sent. Questions, selected
+business context, generated SQL and schema metadata are processed temporarily
+and are not retained. Reusable context profiles stay local. Read
+[Using QuerIA](Using-QuerIA) and [Privacy](Privacy) for the exact boundary.
+
+## Updates, feedback and help
+
+Official macOS packages are Developer ID signed and Apple notarized. Windows
+beta packages remain unsigned. Every download has a SHA-256 file; updates are
+installed only after an explicit action. See [Installation](Installation) and
+[Updates, Recovery and Restores](Updates-Recovery-and-Restores).
+
+Request Beta Tester access from **Settings → Account** using a short description
+of the workflow you want to test. Keep credentials and confidential data out of
+feedback.
+
+- [Troubleshooting](Troubleshooting) and [Frequently Asked Questions](Frequently-Asked-Questions)
+- [Community, Ideas and Requests](Community-Ideas-and-Requests)
+- [Version History](Version-History) and [Roadmap to 1.0](Roadmap-to-1.0)
 - [Report a bug](https://github.com/DavLagoHern/LakeDB/issues/new?template=bug-report.yml)

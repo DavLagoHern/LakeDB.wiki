@@ -1,6 +1,6 @@
 # Compatibility
 
-This is the conservative support baseline for LakeDB Beta 6 and the intended 1.0 foundation.
+This is the conservative support baseline for LakeDB Beta 7.2 and the intended 1.0 foundation. Package architectures and engine capability boundaries are unchanged by this update.
 
 ## Desktop systems
 
@@ -40,7 +40,7 @@ SQLite supports tables, views, triggers, SQL execution and cancellation,
 explicit transactions, safe row editing, `EXPLAIN QUERY PLAN`, local
 diagnostics and reviewable AI help. Database dump/restore, schema comparison,
 table copy, server monitoring, SSH and TLS are not SQLite capabilities in
-Beta 5.1. LakeDB's live internal SQLite database is protected; inspect a copy
+the current beta. LakeDB's live internal SQLite database is protected; inspect a copy
 or backup instead.
 
 See the canonical [compatibility policy](https://github.com/DavLagoHern/LakeDB/blob/main/docs/COMPATIBILITY.md) for connection requirements and feature boundaries.

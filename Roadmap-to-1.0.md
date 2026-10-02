@@ -1,6 +1,6 @@
 # Roadmap to 1.0
 
-![LakeDB Beta 7.1 roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/roadmap/lakedb-roadmap-beta-7.1.png)
+![LakeDB Beta 7.2 roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/roadmap/lakedb-roadmap-beta-7.2.png)
 
 ## Foundation → Beta 3 → Beta 4 → Beta 5 → Beta 6 → Beta 7 → 1.0
 
@@ -11,10 +11,18 @@
 | **Beta 4 — complete** | Reusable business context, Normal and Agentic generation, cross-database relationships, structure and index inspection, `EXPLAIN` review and Beta Tester feedback. |
 | **Beta 5 — complete** | SQLite, visual relationships, system schemas and reviewable access management. |
 | **Beta 6 — complete** | Native PostgreSQL connections, metadata, safe editing, design, exports, operations, transfer paths and review-first AI. |
-| **Beta 7 — current** | Expired-password recovery, customizable shortcuts, clearer history and reviewable model and table migrations. |
+| **Beta 7 — current: 7.2** | Automatic explorer refresh, structure-first comparison, explicit data checks and reviewable migrations, building on password recovery, shortcuts and clearer history. |
 | **1.0 — direction** | Measured quality, trusted signing and distribution, compatibility validation, accessibility and product polish. |
 
 The roadmap is direction, not a fixed schedule.
+
+Beta 7.2 refreshes the explorer after successful metadata-changing SQL and
+starts table analysis with structure checks only. Exact counts and full-content
+checksums remain opt-in, results identify which checks matched, and migration
+plans explain Merge versus Replace data. Local foreign-key schema names no
+longer create a false difference by themselves. Access-management refreshes
+preserve the selected scope, and definition preparation uses bounded
+concurrency.
 
 Beta 7.1 adds customizable shortcuts, clearer history and server information.
 Model comparison avoids row scans; selected-table analysis checks counts,
@@ -49,8 +57,9 @@ bounded investigation; and visible review before every execution.
 
 ### Signed distribution
 
-Apple Developer ID signing and notarization, trusted Windows signing,
-clean-machine installation tests, checksums and verified upgrade paths.
+Apple Developer ID signing and notarization are already delivered for macOS,
+and every package includes checksums. Trusted Windows signing, broader
+clean-machine installation tests and verified upgrade paths remain gates.
 
 ### Stability and compatibility
 

@@ -52,6 +52,27 @@ structure or partitions. A checksum detects whether content differs; it does
 not enumerate individual row changes. The first 100 rows can be previewed on
 each side separately.
 
+From Beta 7.2, **Tables** starts with **Model** selected and exact row counts
+and checksums off. The available checks have different costs:
+
+| Check | Work performed | What a match establishes |
+| --- | --- | --- |
+| Model | Catalog and definition reads | Compared structures are equivalent |
+| Row counts | Exact counts; may scan table indexes | Both tables have the same number of rows |
+| Content checksum | Reads all rows of the selected tables | The content fingerprints match |
+| Partitions | Reads supported partition metadata | Compared partition definitions match |
+
+Counts and checksums are deliberate actions and can be expensive on large
+production tables. Matching counts or structure alone does not establish data
+equality. Checksums are probabilistic fingerprints and separate source/target
+reads do not form a shared snapshot. Summaries name only the checks actually
+selected.
+
+Foreign keys pointing within each compared schema are matched relative to that
+schema, avoiding false differences when local source and target names differ.
+References to external schemas keep their actual destination and can still
+produce a genuine difference.
+
 The target database initially follows the source database name; choose another
 target manually when needed. Searchable connection and database selectors make
 the direction visible. The eye on an object shows its current target definition
@@ -63,6 +84,18 @@ The Data column has a select-all control for visible eligible tables. Supported
 MySQL/MariaDB changes to an existing table generate `ALTER TABLE`; missing
 tables generate `CREATE TABLE`. Partition changes require a separate migration.
 Foreign-key restrictions may prevent a structural change on the server.
+
+For eligible data actions, **Merge** reads every source row and inserts or
+updates the target while retaining rows that exist only in the target.
+**Replace data**, previously labeled Truncate, deletes target rows before
+copying and may require dependent tables. It uses DELETE rather than the SQL
+`TRUNCATE TABLE` command. Neither mode limits its work to individually changed
+rows. Selecting only Structure avoids data copying; the optional Data action
+is unchecked by default in the model workflow.
+
+Preparing selected object definitions limits concurrent catalog and definition
+reads. This bounds preparation work but does not make subsequent migration
+execution inexpensive or guarantee that server DDL avoids locks.
 
 Use **Run selected** to review and explicitly execute the plan, or **Export SQL**
 to choose statement types and save a script for manual review and execution.

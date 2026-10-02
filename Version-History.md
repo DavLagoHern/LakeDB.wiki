@@ -1,6 +1,6 @@
 # Version History
 
-The [complete version history](https://github.com/DavLagoHern/LakeDB/blob/main/VERSION-HISTORY.md) records every published build with concise `ADD`, `CHANGE`, `FIX` and `SECURITY` entries. The README explains the current product; the roadmap tracks larger feature milestones.
+The [complete version history](https://github.com/DavLagoHern/LakeDB/blob/main/docs/VERSION-HISTORY.md) records every published build with concise `ADD`, `CHANGE`, `FIX` and `SECURITY` entries. The README explains the current product; the roadmap tracks larger feature milestones.
 
 Published releases and their assets are preserved; availability for historical
 builds is shown on each release page.
@@ -9,6 +9,7 @@ builds is shown on each release page.
 
 | Version                                                                          | Main theme                                                                |
 | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| [Beta 7.2](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.7.2) | Automatic explorer refresh, structure-first comparison and clearer migration actions |
 | [Beta 7.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.7.1) | Custom shortcuts, clearer history and reviewable database migrations |
 | [Beta 7.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.7.0) | Expired-password recovery, stable wide-table browsing and organization branding |
 | [Beta 6.3](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.6.3)     | Prioritized SQL completion, clearer maps and connectivity recovery        |
