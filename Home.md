@@ -6,7 +6,17 @@
 
 ![LakeDB Beta 7.2 — Structure first, data by choice](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/releases/beta7.2/lakedb-beta-7.2-1920x1080.png)
 
-## Current release: Beta 7.2
+## Current release: Beta 7.3
+
+Recover a lost connection without closing the workspace: **Retry** opens a
+fresh session and preserves SQL documents and tabs. SQL schema changes refresh
+the affected database, and the database's **Refresh** action preserves the rest
+of the explorer tree. A link button with explanatory tooltips makes shared
+search clearer in English and Spanish.
+
+Read the [Beta 7.3 release notes](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.7.3).
+
+### Also included from Beta 7.2
 
 Create or alter an object in SQL and see the explorer refresh automatically,
 including changes completed before a later script error. Table comparison

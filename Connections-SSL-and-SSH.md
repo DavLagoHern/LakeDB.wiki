@@ -56,6 +56,12 @@ seen from the SSH server. On many shared hosting services this is
 
 LakeDB can reopen a session after selected network errors. It never automatically re-runs a failed query or write, preventing accidental duplicate operations.
 
+Beta 7.3 also detects connection loss while loading databases, objects or table
+data. The recovery screen's **Retry** button replaces the failed session while
+preserving SQL documents and workspace tabs. Production connections require
+manual recovery. Server transactions lost with the previous session cannot be
+restored by reconnecting; review the outcome before executing a write again.
+
 ## Importing connections
 
 The import assistant supports DBeaver, SQLyog, LakeDB JSON/CSV and SQL files containing MySQL or JDBC URLs. Every format opens a review table before anything is saved. Select the rows you want, edit connection names or users, apply one password to the selection or enter passwords individually, and choose how duplicates should be handled.

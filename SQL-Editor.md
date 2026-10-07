@@ -1,5 +1,19 @@
 # SQL Editor
 
+## Explorer refresh after SQL changes
+
+In Beta 7.3, successful `CREATE TABLE`, `ALTER` and `DROP` operations refresh
+the affected database, including qualified targets and successful `USE`
+statements. Changes completed before a later script error still appear.
+Operations that change the database list or whose scope is uncertain retain a
+broader refresh.
+
+Choose **Refresh** in a database's context menu to reload its previously visited
+object categories without rebuilding the rest of the tree. The toolbar refresh
+reloads the connection's database list and objects. The link button beside it
+controls whether search text is shared across connection workspaces; both
+buttons have explanatory tooltips on hover and keyboard focus.
+
 ## Multiple connections, independent tabs
 
 Open as many connection workspaces as your workflow needs. Each connection owns an independent set of SQL and table tabs, its selected database and its active tab. Moving between servers restores that connection's exact context, which makes parallel local, staging and production work much safer and faster.
