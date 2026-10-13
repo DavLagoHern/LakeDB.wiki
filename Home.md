@@ -4,17 +4,22 @@
 
 <p align="center">PostgreSQL · MySQL · MariaDB · SQLite</p>
 
-![LakeDB Beta 7.2 — Structure first, data by choice](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/releases/beta7.2/lakedb-beta-7.2-1920x1080.png)
+![LakeDB Beta 8.0 — One app, your workspaces](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/releases/beta8.0/lakedb-beta-8.0-1920x1080.png)
 
-## Current release: Beta 7.3
+## Current release: Beta 8.0
 
-Recover a lost connection without closing the workspace: **Retry** opens a
-fresh session and preserves SQL documents and tabs. SQL schema changes refresh
-the affected database, and the database's **Refresh** action preserves the rest
-of the explorer tree. A link button with explanatory tooltips makes shared
-search clearer in English and Spanish.
+Open File > New window or use Cmd/Ctrl+Shift+N. Saved connections, encrypted
+credentials, preferences and QuerIA are shared across windows; each window has
+its own live sessions, SQL tabs, queries and workspace. On macOS the windows
+share one Dock icon. Quit/relaunch restores the windows left open.
+Read [Independent Windows](Independent-Windows) for the shared catalogue and
+window-specific session behavior.
 
-Read the [Beta 7.3 release notes](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.7.3).
+The Apple edition prepares Apple sign-in, optional subscriptions, account
+deletion and persistent selected-file permissions. Its App Store rollout is
+separate from the GitHub release.
+
+Read the [Beta 8.0 release notes](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.8.0).
 
 ### Also included from Beta 7.2
 

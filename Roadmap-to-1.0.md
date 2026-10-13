@@ -1,8 +1,8 @@
 # Roadmap to 1.0
 
-![LakeDB Beta 7.2 roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/roadmap/lakedb-roadmap-beta-7.2.png)
+![LakeDB Beta 8.0 roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/roadmap/lakedb-roadmap-beta-8.0.png)
 
-## Foundation → Beta 3 → Beta 4 → Beta 5 → Beta 6 → Beta 7 → 1.0
+## Foundation → Beta 3 → Beta 4 → Beta 5 → Beta 6 → Beta 7 → Beta 8 → 1.0
 
 | Stage | Direction |
 | --- | --- |
@@ -11,10 +11,15 @@
 | **Beta 4 — complete** | Reusable business context, Normal and Agentic generation, cross-database relationships, structure and index inspection, `EXPLAIN` review and Beta Tester feedback. |
 | **Beta 5 — complete** | SQLite, visual relationships, system schemas and reviewable access management. |
 | **Beta 6 — complete** | Native PostgreSQL connections, metadata, safe editing, design, exports, operations, transfer paths and review-first AI. |
-| **Beta 7 — current: 7.3** | Reliable connection recovery, focused database refresh and clearer shared search, building on structure-first comparison, explicit data checks and reviewable migrations. |
+| **Beta 7 — complete** | Reliable connection recovery, focused database refresh and clearer shared search, building on structure-first comparison, explicit data checks and reviewable migrations. |
+| **Beta 8 — current: 8.0** | Independent windows in one app, shared saved connections, restored workspaces and Apple distribution preparation. |
 | **1.0 — direction** | Measured quality, trusted signing and distribution, compatibility validation, accessibility and product polish. |
 
 The roadmap is direction, not a fixed schedule.
+
+Beta 8.0 adds independent window workspaces with shared saved connections and
+credentials. Apple sign-in, subscriptions and deletion are prepared in the
+Apple edition; App Store availability follows review separately.
 
 Beta 7.3 improves lost-connection recovery, makes Retry open a fresh session,
 refreshes the database affected by routine SQL schema changes and clarifies
