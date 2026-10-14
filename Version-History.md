@@ -9,6 +9,7 @@ builds is shown on each release page.
 
 | Version                                                                          | Main theme                                                                |
 | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| [Beta 8.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.8.0) | Independent windows, shared saved connections, restored workspaces and Apple edition preparation |
 | [Beta 7.3](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.7.3) | Reliable connection recovery, focused database refresh and clearer shared search |
 | [Beta 7.2](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.7.2) | Automatic explorer refresh, structure-first comparison and clearer migration actions |
 | [Beta 7.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.7.1) | Custom shortcuts, clearer history and reviewable database migrations |
