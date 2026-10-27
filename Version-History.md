@@ -9,6 +9,7 @@ builds is shown on each release page.
 
 | Version                                                                          | Main theme                                                                |
 | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| [0.9.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.9.0) | Literal version numbering before stable 1.0; same QuerIA, Enterprise and initial Redshift improvements; one manual installation from earlier betas |
 | [Beta 9.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.9.0) | Clearer QuerIA, focused clarification, Enterprise access and initial Redshift support; live AWS validation pending |
 | [Beta 8.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.8.0) | Independent windows, shared saved connections, restored workspaces and Apple edition preparation |
 | [Beta 7.3](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.7.3) | Reliable connection recovery, focused database refresh and clearer shared search |
@@ -53,7 +54,7 @@ builds is shown on each release page.
 | [0.9.3](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.9.3)               | Configurable multi-format streaming exports                               |
 | [0.9.2](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.9.2)               | Complete-query exports and explicit table filters                         |
 | [0.9.1](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.9.1)               | Active-workspace clarity and preference validation                        |
-| [0.9.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.9.0)               | Migration Studio and reliable long-running query workflows                |
+| [0.9.0 — July 2026 legacy](https://github.com/DavLagoHern/LakeDB/tree/legacy/v0.9.0-20260721) | Migration Studio and reliable long-running query workflows                |
 | [0.8.4](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.8.4)               | Home-first launch and restored workspace lifecycle                        |
 | [0.8.3](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.8.3)               | Windows lifecycle and title-bar fixes                                     |
 | [0.8.2](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.8.2)               | Verified in-app update downloads                                          |

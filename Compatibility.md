@@ -27,7 +27,7 @@ Node.js, Electron, Docker and database client libraries are bundled or unnecessa
 | PostgreSQL 18                                      | Validated Beta 6 baseline                              |
 | PostgreSQL 14–17 and managed PostgreSQL services  | Best effort pending broader beta validation            |
 | SQL Server and Oracle Database                    | Unsupported as connection targets                     |
-| Amazon Redshift                                   | Initial Beta 9 integration; live AWS validation pending |
+| Amazon Redshift                                   | Initial 0.9 integration; live AWS validation pending |
 
 Feature availability still depends on server permissions, SQL modes, character sets, collations and storage engines. Integrated SSH requires the operating system's `ssh` command, and table editing requires a primary key or complete non-nullable unique index.
 

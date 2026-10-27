@@ -4,9 +4,16 @@
 
 <p align="center">PostgreSQL · MySQL · MariaDB · SQLite</p>
 
-![LakeDB Beta 9.0 — Ask, clarify and run when ready](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/releases/beta9.0/lakedb-beta-9.0-1920x1080.png)
+![LakeDB 0.9.0 — Ask, clarify and run when ready](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/releases/0.9.0/lakedb-0.9.0-1920x1080.png)
 
-## Current release: Beta 9.0
+## Current release: 0.9.0
+
+0.9.0 restarts the version numbering before stable 1.0. Install it manually
+once if you use a previous `1.0.0-beta.*`, `0.10` or `0.11` build; their
+updaters consider 0.9.0 older. Keep your existing application data. Older
+published packages remain available, and the July 2026 `v0.9.0` source is
+archived under `legacy/v0.9.0-20260721`.
+
 
 QuerIA now keeps each request, SQL and numbered Run action together. Refine a
 selected query or start an independent question. Focused clarification resolves
@@ -24,7 +31,7 @@ Independent windows and shared connections from Beta 8 remain available; see
 [Independent Windows](Independent-Windows). Apple's App Store distribution
 continues through its own review and update channel.
 
-Read the [Beta 9.0 release notes](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.9.0).
+Read the [0.9.0 release notes](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.9.0).
 
 ### Also included from Beta 7.2
 
