@@ -8,6 +8,7 @@
 
 - [Connections, SSL and SSH](Connections-SSL-and-SSH)
 - [PostgreSQL](PostgreSQL)
+- [Redshift beta](Redshift)
 - [SQLite Files](SQLite-Files)
 - [Using QuerIA](Using-QuerIA)
 - [SQL Editor](SQL-Editor)

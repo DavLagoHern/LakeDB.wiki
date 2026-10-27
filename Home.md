@@ -4,22 +4,27 @@
 
 <p align="center">PostgreSQL · MySQL · MariaDB · SQLite</p>
 
-![LakeDB Beta 8.0 — One app, your workspaces](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/releases/beta8.0/lakedb-beta-8.0-1920x1080.png)
+![LakeDB Beta 9.0 — Ask, clarify and run when ready](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/releases/beta9.0/lakedb-beta-9.0-1920x1080.png)
 
-## Current release: Beta 8.0
+## Current release: Beta 9.0
 
-Open File > New window or use Cmd/Ctrl+Shift+N. Saved connections, encrypted
-credentials, preferences and QuerIA are shared across windows; each window has
-its own live sessions, SQL tabs, queries and workspace. On macOS the windows
-share one Dock icon. Quit/relaunch restores the windows left open.
-Read [Independent Windows](Independent-Windows) for the shared catalogue and
-window-specific session behavior.
+QuerIA now keeps each request, SQL and numbered Run action together. Refine a
+selected query or start an independent question. Focused clarification resolves
+real ambiguity after metadata inspection; generating SQL never executes it.
+Read [Using QuerIA](Using-QuerIA) for the workflow and privacy boundary.
 
-The Apple edition prepares Apple sign-in, optional subscriptions, account
-deletion and persistent selected-file permissions. Its App Store rollout is
-separate from the GitHub release.
+Enterprise login connects directly, and pending requests keep a Check access
+button. Connections, field help, initial SQL tabs and migration views are clearer.
 
-Read the [Beta 8.0 release notes](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.8.0).
+Initial [Amazon Redshift](Redshift) support uses the official Python connector
+or AWS Data API. Live AWS validation is pending before stable 1.0, and unsupported
+tools remain disabled. Direct connections require an external Python environment.
+
+Independent windows and shared connections from Beta 8 remain available; see
+[Independent Windows](Independent-Windows). Apple's App Store distribution
+continues through its own review and update channel.
+
+Read the [Beta 9.0 release notes](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.9.0).
 
 ### Also included from Beta 7.2
 

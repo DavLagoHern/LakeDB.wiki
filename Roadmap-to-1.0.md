@@ -1,8 +1,8 @@
 # Roadmap to 1.0
 
-![LakeDB Beta 8.0 roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/roadmap/lakedb-roadmap-beta-8.0.png)
+![LakeDB Beta 9.0 roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/roadmap/lakedb-roadmap-beta-9.0.png)
 
-## Foundation → Beta 3 → Beta 4 → Beta 5 → Beta 6 → Beta 7 → Beta 8 → 1.0
+## Foundation → Beta 3 → Beta 4 → Beta 5 → Beta 6 → Beta 7 → Beta 8 → Beta 9 → 1.0
 
 | Stage | Direction |
 | --- | --- |
@@ -12,10 +12,15 @@
 | **Beta 5 — complete** | SQLite, visual relationships, system schemas and reviewable access management. |
 | **Beta 6 — complete** | Native PostgreSQL connections, metadata, safe editing, design, exports, operations, transfer paths and review-first AI. |
 | **Beta 7 — complete** | Reliable connection recovery, focused database refresh and clearer shared search, building on structure-first comparison, explicit data checks and reviewable migrations. |
-| **Beta 8 — current: 8.0** | Independent windows in one app, shared saved connections, restored workspaces and Apple distribution preparation. |
+| **Beta 8 — complete** | Independent windows in one app, shared saved connections, restored workspaces and Apple distribution preparation. |
+| **Beta 9 — current: 9.0** | Clearer QuerIA cards, refinement and clarification; pending Enterprise access checks; initial Redshift transports with live AWS validation pending. |
 | **1.0 — direction** | Measured quality, trusted signing and distribution, compatibility validation, accessibility and product polish. |
 
 The roadmap is direction, not a fixed schedule.
+
+Beta 9.0 improves QuerIA and Enterprise access and introduces initial Redshift
+transports. Live AWS validation, compatibility and upgrade checks remain gates
+before stable 1.0. Read [Redshift](Redshift) for requirements and limits.
 
 Beta 8.0 adds independent window workspaces with shared saved connections and
 credentials. Apple sign-in, subscriptions and deletion are prepared in the

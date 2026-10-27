@@ -47,15 +47,34 @@ inspected.
 
 1. Connect and select the active database.
 2. Open a **QuerIA** tab.
-3. Write one request on a line.
+3. Write a request in the question box.
 4. Select **Normal** or **Agentic**.
 5. Keep the default business context, choose another one or select no context.
 6. Choose **Generate with AI**.
 7. Review the SQL, explanation, assumptions, tables and plan signals.
-8. Choose **Copy SQL** or **Run query**.
+8. Choose **Copy SQL** or the numbered **Run query** action on that SQL card.
 
-Running a statement activates the normal Query results tab. QuerIA stays open
-and a new blank line is ready.
+Each card keeps the request, SQL and actions together. Running a statement
+activates the normal Query results tab. Preparing SQL does not execute it.
+
+Choose **Refine** on a card to use that query's question and SQL as context for
+the next request. The composer names the query being refined, and the original
+stays available. Choose **New question** to start an independent request.
+Rows and query results are not included in refinement context.
+
+When inspected metadata leaves a real ambiguity about tables, relationships
+or business meaning, QuerIA may ask one specific question. Reply and choose
+**Continue** to resume the original request. Routine missing filter values can
+still use visible placeholders; credentials, rows and query results are not
+requested as clarification answers.
+
+## Enterprise access
+
+Signing in connects to the assigned organization without a second confirmation.
+If administrator approval is required, access remains **Pending approval** with
+a **Check access** button. Check without closing Preferences or repeating the
+request; once approved, LakeDB connects directly. You can choose **Use public
+service** to leave Enterprise yourself.
 
 Table labels beside a generated result are interactive. Selecting one opens
 that table in the lower workspace without moving away from QuerIA.
@@ -80,7 +99,8 @@ of stopping the workflow with repeated questions.
 - data changes: `INSERT`, `UPDATE`, `DELETE` and supported engine-specific forms;
 - schema changes: `CREATE`, `ALTER`, `DROP`, `TRUNCATE`, `RENAME`.
 
-LakeDB rejects multiple statements, privilege changes, server administration,
+Multiple statements may be prepared when requested; review every statement
+before running the card. LakeDB rejects privilege changes, server administration,
 file writes, bulk loading, indirect execution and other unsafe output. Normal
 read-only and destructive-operation protections still apply.
 
