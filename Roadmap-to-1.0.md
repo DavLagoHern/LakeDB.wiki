@@ -1,6 +1,6 @@
-# Roadmap to 1.0
+# Roadmap: 1.0 and beyond
 
-![LakeDB 0.9.0 roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/roadmap/lakedb-roadmap-0.9.0.png)
+![LakeDB 1.0 roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/roadmap/lakedb-roadmap-1.0.0.png)
 
 ## Foundation → Beta 3 → Beta 4 → Beta 5 → Beta 6 → Beta 7 → Beta 8 → 0.9 → 1.0
 
@@ -13,14 +13,15 @@
 | **Beta 6 — complete** | Native PostgreSQL connections, metadata, safe editing, design, exports, operations, transfer paths and review-first AI. |
 | **Beta 7 — complete** | Reliable connection recovery, focused database refresh and clearer shared search, building on structure-first comparison, explicit data checks and reviewable migrations. |
 | **Beta 8 — complete** | Independent windows in one app, shared saved connections, restored workspaces and Apple distribution preparation. |
-| **0.9.0 — current** | Clearer QuerIA cards, refinement and clarification; pending Enterprise access checks; initial Redshift transports with live AWS validation pending. |
-| **1.0 — direction** | Measured quality, trusted signing and distribution, compatibility validation, accessibility and product polish. |
+| **0.9.0 — released** | Clearer QuerIA cards, refinement and clarification; pending Enterprise access checks; initial Redshift transports with live AWS validation pending. |
+| **1.0.0 — current** | Consistent interface scaling, readable numeric/empty cells, direct row-limit settings and background query notifications. |
+| **Next directions** | SQL parameters, row-level differences, live Redshift validation and wider compatibility. |
 
 The roadmap is direction, not a fixed schedule.
 
 0.9.0 improves QuerIA and Enterprise access and introduces initial Redshift
 transports. Live AWS validation, compatibility and upgrade checks remain gates
-before stable 1.0. Read [Redshift](Redshift) for requirements and limits.
+with Redshift remaining experimental in 1.0. Read [Redshift](Redshift) for requirements and limits.
 
 Beta 8.0 adds independent window workspaces with shared saved connections and
 credentials. Apple sign-in, subscriptions and deletion are prepared in the
@@ -56,7 +57,7 @@ Beta 6.3 adds prioritized, dialect-aware keyword completion, faster and more
 legible relationship maps across all four engines, and actionable recovery
 states when a database or LakeDB Service cannot be reached.
 
-## Gates before 1.0
+## Continuing quality work
 
 ### AI quality
 
@@ -73,8 +74,9 @@ bounded investigation; and visible review before every execution.
 ### Signed distribution
 
 Apple Developer ID signing and notarization are already delivered for macOS,
-and every package includes checksums. Trusted Windows signing, broader
-clean-machine installation tests and verified upgrade paths remain gates.
+and every package includes checksums. Windows 1.0 is unsigned; trusted Windows
+signing remains future work. Broader clean-machine installation and upgrade
+testing continue alongside releases.
 
 ### Stability and compatibility
 

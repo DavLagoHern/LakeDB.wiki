@@ -4,15 +4,15 @@
 
 <p align="center">PostgreSQL · MySQL · MariaDB · SQLite</p>
 
-![LakeDB 0.9.0 — Ask, clarify and run when ready](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/releases/0.9.0/lakedb-0.9.0-1920x1080.png)
+![LakeDB 1.0 — Your databases. Your next move.](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/releases/1.0.0/lakedb-1.0.0-1920x1080.png)
 
-## Current release: 0.9.0
+## Current release: 1.0.0
 
-0.9.0 restarts the version numbering before stable 1.0. Install it manually
-once if you use a previous `1.0.0-beta.*`, `0.10` or `0.11` build; their
-updaters consider 0.9.0 older. Keep your existing application data. Older
-published packages remain available, and the July 2026 `v0.9.0` source is
-archived under `legacy/v0.9.0-20260721`.
+1.0 drops the beta release label and adds consistent interface scaling,
+readable numeric and empty result cells, direct row-limit settings and optional
+background query notifications without SQL or result data. Existing profiles
+are preserved. Install manually when coming from historical `1.0.0-beta.*`
+builds; older updater channels may not offer the transition.
 
 
 QuerIA now keeps each request, SQL and numbered Run action together. Refine a
@@ -24,14 +24,14 @@ Enterprise login connects directly, and pending requests keep a Check access
 button. Connections, field help, initial SQL tabs and migration views are clearer.
 
 Initial [Amazon Redshift](Redshift) support uses the official Python connector
-or AWS Data API. Live AWS validation is pending before stable 1.0, and unsupported
+or AWS Data API. Redshift remains experimental while live AWS validation is pending; unsupported
 tools remain disabled. Direct connections require an external Python environment.
 
 Independent windows and shared connections from Beta 8 remain available; see
 [Independent Windows](Independent-Windows). Apple's App Store distribution
 continues through its own review and update channel.
 
-Read the [0.9.0 release notes](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.9.0).
+Read the [1.0.0 release notes](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0).
 
 ### Also included from Beta 7.2
 

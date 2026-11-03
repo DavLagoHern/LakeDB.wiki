@@ -19,7 +19,7 @@ matches.
 ## Windows x64
 
 Download `win-x64-setup.exe` for a normal installation, or
-`win-x64-portable.exe` to run LakeDB without installing it. The public beta
+`win-x64-portable.exe` to run LakeDB without installing it. The Windows release
 does not yet have a trusted Windows code-signing certificate. If Microsoft
 Defender SmartScreen appears, verify that the file and SHA-256 came from the
 official release, select **More info**, then **Run anyway**.
