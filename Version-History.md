@@ -9,6 +9,7 @@ builds is shown on each release page.
 
 | Version                                                                          | Main theme                                                                |
 | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| [1.1.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.1.0) | Codex tabs and server-side sorting, filtering and search |
 | [1.0.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0) | First release without the beta label; consistent scaling, clearer result cells, background query notifications and optional Apple contributions |
 | [0.9.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v0.9.0) | Literal version numbering before stable 1.0; same QuerIA, Enterprise and initial Redshift improvements; one manual installation from earlier betas |
 | [Beta 9.0](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.0.0-beta.9.0) | Clearer QuerIA, focused clarification, Enterprise access and initial Redshift support; live AWS validation pending |

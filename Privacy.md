@@ -49,6 +49,13 @@ Retained:
 - success or failure;
 - aggregate operational usage and latency.
 
+## Codex in the direct downloads
+
+Codex uses a separate ChatGPT sign-in. If you enable it, your messages and the
+database context it uses can be sent to OpenAI, including schema metadata and
+bounded results from reads. LakeDB keeps database credentials and the saved
+conversation history locally. [Using Codex](Using-Codex)
+
 Prepared SQL is shown for review and executes from the user's computer only
 after an explicit action.
 

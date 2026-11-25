@@ -6,7 +6,13 @@
 
 ![LakeDB 1.0 — Your databases. Your next move.](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/releases/1.0.0/lakedb-1.0.0-1920x1080.png)
 
-## Current release: 1.0.0
+## Current release: 1.1.0
+
+Use [Codex in a database tab](Using-Codex) to inspect a connection, ask questions
+about SQL and review proposed changes. Supported large results can be sorted,
+filtered and searched on the server. See the [1.1.0 release notes](https://github.com/DavLagoHern/LakeDB/releases/tag/v1.1.0).
+
+## LakeDB 1.0.0
 
 1.0 drops the beta release label and adds consistent interface scaling,
 readable numeric and empty result cells, direct row-limit settings and optional
@@ -81,15 +87,14 @@ and beta terms in **Settings**. Normal generation returns a direct SQL draft;
 Agentic generation can inspect relevant structures, relationships, indexes and
 SELECT plans before returning visible SQL. Execution always remains explicit.
 
-Credentials, rows and query results are never sent. Questions, selected
+QuerIA requests exclude credentials, rows and query results. Codex has a separate [data-sharing boundary](Using-Codex). Questions, selected
 business context, generated SQL and schema metadata are processed temporarily
 and are not retained. Reusable context profiles stay local. Read
 [Using QuerIA](Using-QuerIA) and [Privacy](Privacy) for the exact boundary.
 
 ## Updates, feedback and help
 
-Official macOS packages are Developer ID signed and Apple notarized. Windows
-beta packages remain unsigned. Every download has a SHA-256 file; updates are
+Official macOS packages are Developer ID signed and Apple notarized. Windows 1.1.0 packages are unsigned. Every download has a SHA-256 file; updates are
 installed only after an explicit action. See [Installation](Installation) and
 [Updates, Recovery and Restores](Updates-Recovery-and-Restores).
 

@@ -1,8 +1,8 @@
 # Roadmap: 1.0 and beyond
 
-![LakeDB 1.0 roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/roadmap/lakedb-roadmap-1.0.0.png)
+![LakeDB 1.1.0 roadmap](https://raw.githubusercontent.com/DavLagoHern/LakeDB/main/docs/assets/roadmap/lakedb-roadmap-1.1.0.png)
 
-## Foundation → Beta 3 → Beta 4 → Beta 5 → Beta 6 → Beta 7 → Beta 8 → 0.9 → 1.0
+## Foundation → Beta 3 → Beta 4 → Beta 5 → Beta 6 → Beta 7 → Beta 8 → 0.9 → 1.0 → 1.1
 
 | Stage | Direction |
 | --- | --- |
@@ -14,7 +14,8 @@
 | **Beta 7 — complete** | Reliable connection recovery, focused database refresh and clearer shared search, building on structure-first comparison, explicit data checks and reviewable migrations. |
 | **Beta 8 — complete** | Independent windows in one app, shared saved connections, restored workspaces and Apple distribution preparation. |
 | **0.9.0 — released** | Clearer QuerIA cards, refinement and clarification; pending Enterprise access checks; initial Redshift transports with live AWS validation pending. |
-| **1.0.0 — current** | Consistent interface scaling, readable numeric/empty cells, direct row-limit settings and background query notifications. |
+| **1.1.0 — current** | Codex connection tabs and server-side result tools. |
+| **1.0.0 — released** | Consistent interface scaling, readable numeric/empty cells, direct row-limit settings and background query notifications. |
 | **Next directions** | SQL parameters, row-level differences, live Redshift validation and wider compatibility. |
 
 The roadmap is direction, not a fixed schedule.
